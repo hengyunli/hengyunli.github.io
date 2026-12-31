@@ -1,723 +1,327 @@
 # jemdoc: menu{MENU}{publications.html}
 # jemdoc: nofooter
-= Hengyun Neil Li - Publications
+# jemdoc: title{Hengyun Neil Li - Publications}
+= {{<span class="site-name">}}Hengyun Neil Li{{</span>}} Publications
+[\#industry-reports Reports] [\#journals Research papers] [\#conferences Conferences] [\#books Books] [\#manuscripts Manuscripts]
 
+~~~
+{}{raw}
+<div class="publication-intro">
+<p><a href="https://scholar.google.com.hk/citations?user=QD0YMCEAAAAJ&amp;hl=en">Google Scholar</a><span>Over 8,000 citations</span><span>h-index 44</span><span>i10-index 73</span></p>
+<p class="author-key"><span>* Corresponding author</span><span># Supervised student or research assistant</span><span>† Equal contribution</span></p>
+</div>
+<div class="publications">
+~~~
 
+== {{<span id="industry-reports">}}Industry Reports{{</span>}}
 
+- {{<span id="work-hotel-index"></span>}}{{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://smart-tourism-hospitality.com/research/dit-2026 China Hotel Group Digital Intelligence Transformation Index Report]{{</span>}} {{<span class="venue">}}{{<span class="official-name">}}《2026中国酒店集团数智化转型指数报告》{{</span>}} China Hospitality Association and PolyU \M Editor-in-Chief{{</span>}} {{<span class="work-tools">}}[media.html\#hotel-index Media coverage]{{</span>}}
 
- (\*Corresponding Author; \#Supervised Student/RA; †Equal contribution. [https://scholar.google.com.hk/citations?user=QD0YMCEAAAAJ&hl=zh-CN&oi=ao *Google h-index: 44; Google i-10 index: 73; Google citations: Over 8,000*])
+- {{<span id="work-ai-hotels"></span>}}{{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://smart-tourism-hospitality.com/research/ai-cases-2026 AI \+ Hotels: Case Studies across Ten Application Scenarios]{{</span>}} {{<span class="venue">}}{{<span class="official-name">}}《2026中国酒店业AI应用十大场景案例》{{</span>}} China Hospitality Association and PolyU \M Editor-in-Chief{{</span>}} {{<span class="work-tools">}}[media.html\#ai-hotels Media coverage]{{</span>}}
 
-== Books
+== {{<span id="journals">}}Research Papers{{</span>}}
 
-- Tourism and Hospitality Transformed: Navigating with AI and Big Data. \n
-Publish in 2027.
+- {{<span id="crossing-platforms"></span>}}{{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/10591478261511722 Crossing Platforms, Connecting Modalities: A Multisource and Multimodal Interactive Neural Network for Enhanced Revenue Prediction in Service Operations]{{</span>}} {{<span class="byline">}}Mu, J., Xu, J., *Li, H.\**, Qiu, L., & Mei, X.{{</span>}} {{<span class="venue">}}Production and Operations Management. Online first. Corresponding author. *UTD24 Top Business Journal*.{{</span>}} {{<span class="work-tools">}}[https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5172053 SSRN]{{</span>}}
 
-== Knowledge Transfer and Industry Reports
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2026.104871 Proactive prediction of pre-stay hotel service failures: Evidence from longitudinal field data across major holidays]{{</span>}} {{<span class="byline">}}Huang, G. I., Chen, M. L., Zhang, C. J., *Li, H.*, Xiao, Q., Ye, B., Hong, H., & Yu, S.{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 140, 104871. Online 2026, January 2027 issue.{{</span>}}
 
-- China Hotel Group Digital Intelligence Transformation Index Report 中国酒店集团数智化转型指数报告 (2026). Collaboration with China Hospitality Association. Role: *Editor-in-Chief*.
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ins.2026.123897 A multimodal decision support framework for multi-criteria sorting with emotion-aware online reviews]{{</span>}} {{<span class="byline">}}Pan, X., He, S.\*, Wang, S., *Li, H.\**, & Martínez, L.{{</span>}} {{<span class="venue">}}Information Sciences, 757, 123897.{{</span>}}
 
-- AI \+ Hotels: Case Studies across Ten Application Scenarios 人工智能+酒店：十大场景应用案例 (2026). Collaboration with China Hospitality Association. Role: *Editor-in-Chief*.
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/09669582.2026.2696427 Tourism development in the context of ecological transformation: The role of governments’ environmental protection attention]{{</span>}} {{<span class="byline">}}Li, X., Dogru, T., Zhao, Q., Liang, C., & *Li, H.\**{{</span>}} {{<span class="venue">}}Journal of Sustainable Tourism.{{</span>}}
 
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2026.105450 Multimodal deep learning for tourism demand forecasting]{{</span>}} {{<span class="byline">}}Xu, Y., Zhang, Y., Weng, F., Ma, Y., *Li, H.\**, & Wang, J.{{</span>}} {{<span class="venue">}}Tourism Management, 117, 105450.{{</span>}}
 
-== Selected Manuscripts under Revision/in progress
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://dl.acm.org/doi/abs/10.1145/3774904.3792574 Securing your place in the review network: A dynamic embeddedness-aware graph neural network for restaurant survival prediction]{{</span>}} {{<span class="byline">}}Zang, Y., *Li, H.\**, Yu, X., & Qiu, L.{{</span>}} {{<span class="venue">}}WWW '26: Proceedings of the ACM Web Conference 2026. *\[CCF A, Top AI\/CS Conference\]*{{</span>}}
 
-- Ji, H., *Li, H.\**, & Qiu, L. (Under major revision). \n
-Does "green" color your judgement? The effect of online sustainability labeling on hotel ratings on digital platforms. \n
-Information System Research. Corresponding author. *UTD24 Top Business Journal*. \n
-\[[https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5052972 Link]\]
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.annals.2026.104117 Tourist expression heterogeneity in multimodal sentiment]{{</span>}} {{<span class="byline">}}Zhang, J., Li, J., Mu, J., Xu, J., & *Li, H.*{{</span>}} {{<span class="venue">}}Annals of Tourism Research, 117, 104117.{{</span>}}
 
-- Du, Z. *Li, H.\**, Sun, S., Qiu, L. (Under major revision). \n
-Cross-Role Experience and Property Performance. \n
-Information System Research. Corresponding author. *UTD24 Top Business Journal*.
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/IMDS-12-2024-1195 Distal or proximal? Evidence from the effect of spatial distance on online review helpfulness]{{</span>}} {{<span class="byline">}}Qiao, S., Zhang, Z., *Li, H.*, & Zhang, Z.{{</span>}} {{<span class="venue">}}Industrial Management & Data Systems, 126, 1125–1153.{{</span>}}
 
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/00472875251349239 Unveiling dynamic determinants of tourism competitiveness: Analysis integrating multimodal data and spatiotemporal machine learning]{{</span>}} {{<span class="byline">}}Zhao, Q., *Li, H.\**, Wang, B., Xu, P., & Jin, P.\*{{</span>}} {{<span class="venue">}}Journal of Travel Research, 65, 1871–1894.{{</span>}}
 
-- *Li, H.*†, Mu, J†, Xu, J., Mei, X., & Qiu, L. (Under major revision). \n
-When words meet images: Enhancing online review sentiment prediction and interpretation using cross-modal interactive learning network. \n
-Journal of Management Information Systems. *FT50 Top Business Journal*. \n
-\[[https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5001385 Link]\]
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/10941665.2025.2511785 Daily tourism demand forecasting based on a novel Holiformer algorithm: impact of holiday schedule embedding]{{</span>}} {{<span class="byline">}}Yan, X., Zhang, Y., Weng, F., Ma, Y., *Li, H.\**, & Wang, J.{{</span>}} {{<span class="venue">}}Asia Pacific Journal of Tourism Research, 31, 469–492.{{</span>}}
 
-- Zang, Y., *Li, H.\**, Yu, X., Qiu, L. (Reject & resubmit). \n
-Predicting Restaurant Survival under Operational Opacity: A Dynamic Graph Neural Network Framework Grounded by Network Embeddedness Theory. \n
-Production and Operations Management. Corresponding author. *UTD24 Top Business Journal*.
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/00472875241310818 Beyond Visual Appeal: The Impact of Multisensory Experience of Hotel Marketing and Review Images on Sales]{{</span>}} {{<span class="byline">}}Sun, H., Xu, H., Sun, S., *Li, H.*, & Wang, S.{{</span>}} {{<span class="venue">}}Journal of Travel Research, 65, 687–712.{{</span>}} {{<span class="work-notes">}}*ESI Highly Cited Paper (Top 1%)*.{{</span>}}
 
-- Jin, Y., *Li, H.\**, Qiu, L. (Under review). \n
-The Unexpected Guardian: Generative AI’s Role in Curbing Review Manipulation on Digital Platforms. \n
-Production and Operations Management. Corresponding author.
+- {{<span class="work-year">}}2026{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/10963480241305748 Tourism demand interval forecasting with an intelligence optimization-based integration method]{{</span>}} {{<span class="byline">}}Zhou, Y., *Li, H.*, Wang, J., & Yu, Y.{{</span>}} {{<span class="venue">}}Journal of Hospitality & Tourism Research, 50, 135–151.{{</span>}}
 
-- Ji, H., *Li, H.\**, & Qiu, L. (In progress). \n
-Hotel Pictorial Strategies in Response to the Home Sharing Disruption: A Quasi-Experimental Design. Working paper.
+- {{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tmp.2025.101401 Does the luxury hotel cover photo matter? Understanding the impact of picture value types on consumers' behavioral intentions on OTAs]{{</span>}} {{<span class="byline">}}Xi, J., Hao, F., Cai, D., Zhang, C. J., & *Li, H.\**{{</span>}} {{<span class="venue">}}Tourism Management Perspectives, 58, 101401.{{</span>}}
 
-- Zang, Y., *Li, H.\**, Yu, X., Qiu, L. (In progress). \n
-Disen-Surv: Unveiling Social-Spatial Interdependencies through Physical–Digital Cross-Network Disentanglement for Restaurant Survival Prediction. Working paper.
+- {{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2025.105254 Coupling mobile positioning data and discrete choice model to decode travelers’ spatial choices within urban destinations]{{</span>}} {{<span class="byline">}}Mai, K., Xu, Y., Chen, X., *Li, H.*, & Park, S.{{</span>}} {{<span class="venue">}}Tourism Management, 111, 105254.{{</span>}}
 
-- Du, Z. *Li, H.\**, Sun, S., Qiu, L. (In progress). \n
-Product Diversification Effect on Digital Platforms. Working paper.
+- {{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.jhtm.2025.101308 Self-enhancing or self-deprecating: How humor rescues imperfect service robots]{{</span>}} {{<span class="byline">}}Zhang, M., Liu, H., & *Li, H.*{{</span>}} {{<span class="venue">}}Journal of Hospitality and Tourism Management, 64, 101308.{{</span>}}
 
+- {{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2025.105206 Unlocking the power of multimodal online reviews: A multisensory perspective]{{</span>}} {{<span class="byline">}}Sun, S., Sun, H., Xu, H., *Li, H.*, & Wang, S.{{</span>}} {{<span class="venue">}}Tourism Management, 111, 105206.{{</span>}}
 
+- {{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.annals.2025.103959 Time and feature varying tourism demand forecasting]{{</span>}} {{<span class="byline">}}Gao, H., *Li, H.\**, & Zhang, C. J.{{</span>}} {{<span class="venue">}}Annals of Tourism Research, 112, 103959.{{</span>}}
 
-== Journal papers
+- {{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2025.105182 AI-infused video marketing: Exploring the influence of AI-generated tourism videos on tourist decision-making]{{</span>}} {{<span class="byline">}}Seo, I. T., Liu, H., *Li, H.*, & Lee, J. S.{{</span>}} {{<span class="venue">}}Tourism Management, 110, 105182.{{</span>}}
 
-- Mu, J., Xu, J., *Li, H.\**, Qiu, L., Mei, X. (Accepted). \n
-Crossing Platforms, Connecting Modalities: A Multisource and Multimodal Interactive Neural Network for Enhanced Revenue Prediction in Service Operations.  \n
-Production and Operations Management. Corresponding author. *UTD24 Top Business Journal*.  \n
-\[[https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5172053 Link]\]
+- {{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2025.105179 Generative artificial intelligence in tourism management: An integrative review and roadmap for future research]{{</span>}} {{<span class="byline">}}*Li, H.*, Xi, J., Hsu, C. H. C., Yu, B. X. B., & Zheng, X. K.{{</span>}} {{<span class="venue">}}Tourism Management, 110, 105179.{{</span>}} {{<span class="work-notes">}}*ESI Highly Cited Paper (Top 1%)*.{{</span>}}
 
-- Huang, G., Chen, M., Zhang, C., *Li, H.*, Xiao, Q., Hong, H. & Yu, S.  (2026). \n
-Proactive prediction of pre-stay hotel service failures: Evidence from longitudinal field data across major holidays \n
-International Journal of Hospitality Management, 104871. \n
-\[[https://doi.org/10.1016/j.ijhm.2026.104871 Link]\]
+- {{<span id="work-swarm-intelligence"></span>}}{{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.annals.2025.103932 Tourism combination forecasting with swarm intelligence]{{</span>}} {{<span class="byline">}}*Li, H.*, Guo, H., Wang, J., Wang, Y., & Wu, C.{{</span>}} {{<span class="venue">}}Annals of Tourism Research, 111, 103932.{{</span>}}
 
-- Pan, X., He, S.\*, Wang, S., *Li, H.\**, & Martínez, L.  (2026). \n
-A multimodal decision support framework for multi-criteria sorting with emotion-aware online reviews \n
-Information Sciences, 757, 123897.  \n
-\[[https://doi.org/10.1016/j.ins.2026.123897 Link]\]
+- {{<span id="work-restaurant-survival"></span>}}{{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2024.105038 Restaurant survival prediction using machine learning: Do the variance and sources of customers’ online reviews matter?]{{</span>}} {{<span class="byline">}}*Li, H.*, Zhou, A., Zheng, X., Xu, J., & Zhang, J.{{</span>}} {{<span class="venue">}}Tourism Management, 107, 105038.{{</span>}} {{<span class="work-tools">}}[media.html\#restaurant-survival Media coverage]{{</span>}}
 
+- {{<span id="work-beauty-premium"></span>}}{{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/00472875241227611 The “Beauty Premium” Phenomenon: Appearance Discrimination in the P2P Market]{{</span>}} {{<span class="byline">}}*Li, H.*, Cai, D.\#, Li, G., & Hu, M.{{</span>}} {{<span class="venue">}}Journal of Travel Research, 64, 783–811.{{</span>}} {{<span class="work-notes">}}Included in the “Research Horizons” section of Horizons magazine; Invited to present at IMPACT2024 Conference.{{</span>}} {{<span class="work-tools">}}[media.html\#beauty-premium Media coverage]{{</span>}}
 
-- Li, X., Dogru, T., Zhao, Q., Liang, C., & *Li, H.\** (2026). \n
-Tourism development in the context of ecological transformation: The role of governments’ environmental protection attention. \n
-Journal of Sustainable Tourism. \n
-\[[https://doi.org/10.1080/09669582.2026.2696427 Link]\]
+- {{<span id="work-cover-images"></span>}}{{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2024.103919 First impressions on sharing accommodation market platforms: The association between cover image type and property listing price]{{</span>}} {{<span class="byline">}}Lin, L., Hu, M., *Li, H.*, & Liu, M.{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 123, 103919.{{</span>}}
 
+- {{<span id="work-hotel-demand-photos"></span>}}{{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.annals.2024.103820 User-generated photos in hotel demand forecasting]{{</span>}} {{<span class="byline">}}Xu, J., Zhang, W.\#, *Li, H.*, Zheng, X. K., & Zhang, J.{{</span>}} {{<span class="venue">}}Annals of Tourism Research, 108, 103820.{{</span>}}
 
-- Xu, Y., Zhang, Y., Weng, F., Ma, Y., *Li, H.\**, & Wang, J. (2026). \n
-Multimodal deep learning for tourism demand forecasting. \n
-Tourism Management. 117, 105450. \n
-\[[https://doi.org/10.1016/j.tourman.2026.105450 Link]\]
+- {{<span id="work-retrieval-augmented-generation"></span>}}{{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1145/3637528.3671470 A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models]{{</span>}} {{<span class="byline">}}Fan, W., Ding, Y., Ning, L., Wang, S., *Li, H.*, Yin, D., Chua, T.-S., & Li, Q.{{</span>}} {{<span class="venue">}}Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, 6491–6501. *\[CCF A, Top AI\/CS Conference\]*{{</span>}} {{<span class="work-notes">}}Collaboration with Baidu Inc. Featured by 专知, with over 2,600 reads.{{</span>}} {{<span class="work-tools">}}[https://advanced-recommender-systems.github.io/RAG-Meets-LLMs/ Project website] [media.html\#retrieval-augmented-generation Media coverage]{{</span>}}
 
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2023.104855 Impacts of user-generated images in online reviews on customer engagement: A panel data analysis]{{</span>}} {{<span class="byline">}}*Li, H.*, Liu, H., Shin, H., & Ji, H.\#{{</span>}} {{<span class="venue">}}Tourism Management, 101, 104855.{{</span>}}
 
-- Zang, Y., *Li, H.\**, Yu, X., & Qiu, L. (2026). \n
-Securing your place in the review network: A dynamic embeddedness-aware graph neural network for restaurant survival prediction. \n
-WWW '26: Proceedings of the ACM Web Conference 2026. *\[CCF A, Top AI\/CS Conference\]* \n
-\[[https://dl.acm.org/doi/abs/10.1145/3774904.3792574 Link]\]
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tmp.2024.101231 Does a higher responder level generate more traveller reviews? The moderating role of managerial response content]{{</span>}} {{<span class="byline">}}Zhang, Z., Zhang, Z., *Li, H.*, Xu, Y., & Lv, C.{{</span>}} {{<span class="venue">}}Tourism Management Perspectives, 51, 101231.{{</span>}}
 
-- Zhang, J., Li, J., Xu, J., Mu, J., & *Li, H.* (2026). \n
-Tourist expression heterogeneity in multimodal sentiment. \n
-Annals of Tourism Research. \n
-\[[https://doi.org/10.1016/j.annals.2026.104117 Link]\]
+- {{<span id="work-photo-sharing"></span>}}{{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/IJCHM-08-2023-1138 What drives consumers to post more photos in online reviews? A trait activation theory perspective]{{</span>}} {{<span class="byline">}}Cai, D.\#, *Li, H.\**, Law, R., Ji, H., Gao, H.{{</span>}} {{<span class="venue">}}International Journal of Contemporary Hospitality Management, 36(12), 3989–4010.{{</span>}} {{<span class="work-tools">}}[media.html\#photo-sharing Media coverage]{{</span>}}
 
-- Qiao, S., Zhang, Z., *Li, H.*, & Zhang, Z. (2025). \n
-Distal or proximal? Evidence from the effect of spatial distance on online review helpfulness. \n
-Industrial Management & Data Systems, 1-29. \n
-\[[https://doi.org/10.1108/IMDS-12-2024-1195 Link]\]
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/13683500.2023.2220952 Customers’ hotel staycation experiences: implications from the pandemic]{{</span>}} {{<span class="byline">}}*Li, H.*†, Zhang, J.†, Wan, Q.\#, Wang, Q., & Xu, J.{{</span>}} {{<span class="venue">}}Current Issues in Tourism, 27(11), 1732-1749.{{</span>}}
 
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/IJCHM-09-2022-1084 COVID-19 pandemic and hotel property performance]{{</span>}} {{<span class="byline">}}Yang, Y., *Li, H.\**, & Roehl, W. S.{{</span>}} {{<span class="venue">}}International Journal of Contemporary Hospitality Management, 36(1), 71-90.{{</span>}}
 
-- Xi, J., Hao, F., Cai, D., Zhang, C. J., & *Li, H.\** (2025). \n
-Does the luxury hotel cover photo matter? Understanding the impact of picture value types on consumers' behavioral intentions on OTAs. \n
-Tourism Management Perspectives, 58, 101401. \n
-\[[https://doi.org/10.1016/j.tmp.2025.101401 Link]\]
-
-- Mai, K., Xu, Y., Chen, X., *Li, H.*, & Park, S. (2025). \n
-Coupling mobile positioning data and discrete choice model to decode travelers’ spatial choices within urban destinations. \n
-Tourism Management, 111, 105254. \n
-\[[https://doi.org/10.1016/j.tourman.2025.105254 Link]\]
-
-- Meng, Y., Liu, H., & *Li, H.* (2025). \n
-Self-enhancing or -deprecating: How humor rescues imperfect service robots. \n
-Journal of Hospitality and Tourism Management. In Press. \n
-\[[https://doi.org/10.1016/j.jhtm.2025.101308 Link]\]
-
-- Zhao, Q, *Li, H.\**, Wang, B., Xu., P., & Jin., P.\* (2025). \n
-Unveiling dynamic determinants of tourism competitiveness: Analysis integrating multimodal data and spatiotemporal machine learning. \n
-Journal of Travel Research. \n
-\[[https://doi.org/10.1177/004728752513492 Link]\]
-
-- Xu, Y., Zhang, Y., Weng, F., Ma, Y., *Li, H.\**, & Wang, J. (2025). \n
-Daily tourism demand forecasting based on a novel Holiformer algorithm: The role of holiday schedule embedding. \n
-Asia Pacific Journal of Tourism Research. \n
-\[[https://doi.org/10.1080/10941665.2025.2511785 Link]\]
-
-- Xu, Z., Sun, H., Sun, S., *Li, H.*, & Wang, S. (2025). \n
-Unlocking the power of multimodal online reviews: A multisensory perspective. \n
-Tourism Management, 111, 105206. \n
-\[[https://doi.org/10.1016/j.tourman.2025.105206 Link]\]
-
-
-- Gao, H., *Li, H.\**, & Zhang, J. (2025). \n
-Time and feature varying tourism demand forecasting: An ensemble learning–based meta-learner method. \n
-Annals of Tourism Research. \n
-\[[https://doi.org/10.1016/j.annals.2025.103959 Link]\]
-
-
-- Seo, T., Liu, H., *Li, H.*, Lee, J. (2025). \n
-AI-infused video marketing: Exploring the influence of AI-generated tourism destination videos on tourist decision-making. \n
-Tourism Management, forthcoming. \n
-\[[https://doi.org/10.1016/j.tourman.2025.105182 Link]\]
-
-- *Li, H.*, Xi, J., Hsu, C.H., Yu, B.X., Zheng, X.K. (2025). \n
-Generative Artificial Intelligence in Tourism and Hospitality Management: An Integrative Review and Roadmap for Future Research. \n
-Tourism Management. \n
-*ESI Highly Cited Paper (Top 1%)*. \[[https://doi.org/10.1016/j.tourman.2025.105179 Link]\]
-
-- *Li, H.*, Guo, H., Wang, J., & Wang, Y. (2025). \n
-Tourism combination forecasting with swarm intelligence. \n
-Annals of Tourism Research. Accepted. \n
-\[[https://www.sciencedirect.com/science/article/pii/S0160738325000386 Link]\]
-
-- Sun, H., Xu, Z., Sun, S., *Li, H.*, & Wang, S. (2024). \n
-Beyond visual appeal: Analyzing the impact of sensory experience of hotel marketing and review images on sales. \n
-Journal of Travel Research. \n
-*ESI Highly Cited Paper (Top 1%)*. \[[https://doi.org/10.1177/00472875241310818 Link]\]
-
-- Zhou, Y., *Li, H.*, Wang, J., & Yu, Y. (2024). \n
-Tourism demand interval forecasting with an intelligence optimization-based integration method. \n
-Journal of Hospitality & Tourism Research. 10963480241305748. \n
-\[[https://doi.org/10.1177/10963480241305748 Link]\]
-
-
-- Hu, M., Lin, L., *Li, H.*, & Liu, M. (2024). \n
-First impressions on sharing accommodation market platforms: The association between cover image type and property listing price. \n
-International Journal of Hospitality Management, 123, 103919. \n
-\[[https://www.sciencedirect.com/science/article/pii/S0278431924002317 Link]\]
-
-- *Li, H.*, Zhou, A., Zheng, K., Li, J., Zhang, J., & Xu, J. (2024).\n
-Restaurant survival prediction using machine learning: Does the variance and source of customer-generated online reviews matter? \n
-Tourism Management, 107, 105038. \n
-\[[https://doi.org/10.1016/j.tourman.2024.105038 Link]\]
-
-
-- Xu, J., Zhang, W.\#, *Li, H.*, Zheng, X. K., & Zhang, J. (2024). \n
-User-generated photos in hotel demand forecasting. \n
-Annals of Tourism Research, 108, 103820. \n
-\[[https://doi.org/10.1016/j.annals.2024.103820 Link]\]
-
-- Fan, W., Ding, Y., Ning, L., Wang, S., *Li, H.*, Yin, D., Chua, T., & Li, Q. (2024). \n
-A Survey on RAG Meets LLMs: Towards Retrieval-Augmented Large Language Models. \n
-KDD '24: The 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining Proceedings. *\[CCF A, Top AI\/CS Conference\]* \n
-Collaborated with Baidu Inc, Shared by “专知”, and read by over 2,600 times. \[[https://advanced-recommender-systems.github.io/RAG-Meets-LLMs/ Website]\], \[[https://dl.acm.org/doi/abs/10.1145/3637528.3671470 Link]\]
-
-- *Li, H.*, Liu, H., Shin, H., & Ji, H.\# (2024). \n
-Impacts of user-generated images in online reviews on customer engagement: A panel data analysis. \n
-Tourism Management, 101, 104855. \n
-\[[https://doi.org/10.1016/j.tourman.2023.104855 Link]\]
-
-- *Li, H.*, Cai, D.\#, Li, G., & Hu, M. (2024). \n
-The “Beauty Premium” Phenomenon: Appearance Discrimination in the P2p Market. \n
-Journal of Travel Research, 00472875241227611. \n
-Included in the “Research Horizons” section of Horizons magazine; Invited to present at IMPACT2024 Conference. \[[https://doi.org/10.1177/00472875241227611 Link]\]
-
-- Zhang, Z., Zhang, Z., *Li, H.*, & Xu, Y. (2024). \n
-Does a higher responder level generate more traveler reviews? The moderating role of managerial response content. \n
-Tourism Management Perspectives, 51, 101231. \n
-\[[https://doi.org/10.1016/j.tmp.2024.101231 Link]\]
-
-- Cai, D.\#, *Li, H.\**, Law, R., Ji, H., Gao, H. (2024). \n
-What drives consumers to post more visual contents in restaurant online reviews? A trait activation theory perspective. \n
-International Journal of Contemporary Hospitality Management. \n
-\[[https://www.emerald.com/insight/content/doi/10.1108/ijchm-08-2023-1138/full/html Link]\]
-
-- *Li, H.*†, Zhang, J.†, Wan, Q.\#, Wang, Q., & Xu, J. (2024). \n
-Customer hotel staycation experience during the pandemic. \n
-Current Issues in Tourism, 27(11), 1732-1749. \n
-\[[https://doi.org/10.1080/13683500.2023.2220952 Link]\]
-
-- Yang, Y., *Li, H.\**, & Roehl, W. S. (2024). \n
-COVID-19 pandemic and hotel property performance. \n
-International Journal of Contemporary Hospitality Management, 36(1), 71-90. \n
-\[[https://doi.org/10.1108/IJCHM-09-2022-1084 Link]\]
-
-- Ma, S., *Li, H.*, Hu, M., Yang, H., & Gan, R. (2024). \n
-Tourism demand forecasting based on user-generated images on OTA platforms. \n
-Current Issues in Tourism, 27(11), 1814-1833. \n
-\[[https://doi.org/10.1080/13683500.2023.2216882 Link]\]
-
-- *Li, H.*, Gao, H.\*\#, & Song, H. (2023). \n
-Tourism demand forecasting using granular sentiment analysis. \n
-Annals of Tourism Research, 103, 103667. \n
-\[[https://doi.org/10.1016/j.annals.2023.103667 Link]\]
-
-- *Li, H.*, Ji, H.\#, Luo, K., & Zhang, Z.\* (2023). \n
-Competition and restaurant online review manipulations: A dynamic panel data analysis. \n
-International Journal of Hospitality Management, 115, 103605. \n
-\[[https://doi.org/10.1016/j.ijhm.2023.103605 Link]\]
-
-- *Li, H.*, Zhang, L., Guo, R.\#, Ji, H.\#, & Yu, B. X. (2023). \n
-Information enhancement or hindrance? Unveiling the impacts of user-generated photos in online reviews. \n
-International Journal of Contemporary Hospitality Management, 35(7), 2322-2351. \n
-\[[https://doi.org/10.1108/IJCHM-03-2022-0291 Link]\]
-
-- *Li, H.*, Bruce, X. B., Li, G., & Gao, H.\*\# (2023). \n
-Restaurant survival prediction using customer-generated content: An aspect-based sentiment analysis of online reviews. \n
-Tourism Management, 96, 104707. \n
-*ESI Highly Cited Paper (Top 1%)*. \[[https://doi.org/10.1016/j.tourman.2022.104714 Link]\]
-
-- *Li, H.*, Zhang, L.\*\#, & Hsu, C. H. (2023). \n
-Research on user-generated photos in tourism and hospitality: A systematic review and way forward. \n
-Tourism Management, 96, 104714. \n
-*ESI Highly Cited Paper (Top 1%)*. \[[https://doi.org/10.1016/j.tourman.2022.104714 Link]\]
-
-- *Li, H.*, Wang, Q.\#, Li, G., & Cai, D.\*\# (2023). \n
-Do looks matter for hosts on the peer-to-peer sharing accommodation market?. \n
-Annals of Tourism Research, 98, 103510. \n
-Included in the “Research Horizons” section of Horizons magazine; Media Coverages: SHTM LinkedIn Page; PolyU SHTM WeChat Page; eHotelier. \[[https://doi.org/10.1016/j.annals.2022.103510 Link]\]
-
-- 陈晔, 马季振\#, *李恒云*, 张坤, 陈刚, 金颖\#, ... & 潘冰. (2023). \n
-科技赋能旅游业高质量发展: 实践路径与研究议题. \n
-旅游导刊, 1-22. (All authors are Joint-first authors, invited paper) \n
-\[[https://lydk.bisu.edu.cn/CN/Y2023/V7/I5/1 Link]\]
-
-- Zhang, Z., Zhang, S., *Li, H.*, & Zhang, Z. (2022). \n
-Restaurants’ motivations to solicit fake reviews: A competition perspective. \n
-International Journal of Hospitality Management, 107, 103337. \n
-\[[https://doi.org/10.1016/j.ijhm.2022.103337 Link]\]
-
-- *Li, H.*, Ji, H.\*\#, Liu, H., Cai, D.\#, & Gao, H.\# (2022). \n
-Is a picture worth a thousand words? Understanding the role of review photo sentiment and photo-text sentiment disparity using deep learning algorithms. \n
-Tourism Management, 92, 104559. \n
-*ESI Highly Cited Paper (Top 1%)*. Invited to present at IMPACT2022 Conference. \[[https://www.sciencedirect.com/science/article/pii/S0261517722002205 Link]\]
-
-
-- *Li, H.\**, Meng, F., & Zhang, X. (2022). \n
-Are you happy for me? How sharing positive tourism experiences through social media affects post-trip evaluation. \n
-Journal of Travel Research, 61(3), 477-492. (Authors contributed equally) \n
-\[[https://doi.org/10.1177/0047287521995253 Link]\]
-
-- Hu, M., *Li, H.\**, Song, H., Li, X., & Law, R. (2022). \n
-Tourism demand forecasting using tourist-generated online review data. \n
-Tourism Management, 90, 104490. \n
-*ESI Highly Cited Paper (Top 1%)*. \[[https://doi.org/10.1016/j.tourman.2022.104490 Link]\]
-
-- Li, SN., *Li, H.\**, Song, H., Chen, M. (2022). \n
-Mitigating tourism social costs during a pandemic: Evaluating residents’ perceptions and behavioral intentions. \n
-Journal of Travel Research, 61(3), 493-510. \n
-\[[https://doi.org/10.1177/00472875211000447 Link]\]
-
-- Zhang, Z., Qiao, S., *Li, H.*, & Zhang, Z. (2022). \n
-How rainy-day blues affect customers’ evaluation behavior: Evidence from online reviews. \n
-International Journal of Hospitality Management, 100, 103090. \n
-\[[https://doi.org/10.1016/j.ijhm.2021.103090 Link]\]
-
-- Guo, R.\#, & *Li, H.\** (2022). \n
-Can the amount of information and information presentation reduce choice overload? An empirical study of online hotel booking. \n
-Journal of Travel & Tourism Marketing, 39(1), 87-108. \n
-\[[https://doi.org/10.1080/10548408.2022.2044970 Link]\]
-
-- Cai, D.\#, *Li, H.\**, & Law, R. (2022). \n
-Anthropomorphism and OTA chatbot adoption: A mixed methods study. \n
-Journal of Travel & Tourism Marketing, 39(2), 228-255. \n
-*ESI Highly Cited Paper (Top 1%)*. \[[https://doi.org/10.1080/10548408.2022.2061672 Link]\]
-
-- *Li, H.*, Wang, Q.\#, Zhang, L.\#, & Cai, D.\# (2022) \n
-Big data in China tourism research: A systematic review of publications from international journals. \n
-Journal of China Tourism Research, 18(3), 453-471. (Invited review paper) \n
-\[[https://doi.org/10.1080/19388160.2022.2049943 Link]\]
-
-- *Li, H.\**, Meng, F., & Hudson, S. (2021). \n
-Are hotel guests altruistic? How positive review disconfirmation impacts consumers’ online review behavior. \n
-Journal of Hospitality and Tourism Research, 10963480211030313. \n
-\[[https://doi.org/10.1177/10963480211030313 Link]\]
-
-- *Li, H.*, Qi, R., Liu, H., Meng, F., & Zhang, Z. (2021) \n
-Can time soften your opinion? The influence of consumer experience valence and review device type on restaurant evaluation. \n
-International Journal of Hospitality Management, 92, 102729. \n
-\[[https://doi.org/10.1016/j.ijhm.2020.102729 Link]\]
-
-- Li, X., *Li, H.\**, Pan, B., & Law, R. (2021). \n
-Machine Learning in Internet Search Query Selection for Tourism Forecasting. \n
-Journal of Travel Research, 60(6), 1213-1231. \n
-\[[https://doi.org/10.1177/0047287520934871 Link]\]
-
-
-- Hu, M., Xiao, M., & *Li, H.\** (2021). \n
-Which search queries are more powerful in tourism demand forecasting: Searches via mobile device or PC? \n
-International Journal of Contemporary Hospitality Management, 33(6), 2022-2043. (Three authors contributed equally) \n
-\[[https://doi.org/10.1108/ijchm-06-2020-0559 Link]\]
-
-- Zhang, Z., *Li, H.*, Yang, Y., & Xu, Y. (2021) \n
-Not all words are beneficial: The impact of management response contents on customer engagement behavior. \n
-International Journal of Hospitality Management, 93, 102805. \n
-\[[https://doi.org/10.1016/j.ijhm.2020.102805 Link]\]
-
-- *Li, H.\**, Meng, F., & Pan, B. (2020). \n
-How does review disconfirmation influence customer online review writing behavior? A mixed method investigation in restaurant industry. \n
-International Journal of Contemporary Hospitality Management, 32(11), 3685-3703. \n
-\[[https://doi.org/10.1108/ijchm-03-2020-0234 Link]\]
-
-- *Li, H.*, Hu, M., & Li, G. (2020). \n
-Forecasting tourism demand with multisource big data. \n
-Annals of Tourism Research, 83. \n
-*ESI Highly Cited Paper (Top 1%)*. Media Coverages: SHTM\+ICON LinkedIn Page; PolyU SHTM WeChat Page. \[[https://doi.org/10.1016/j.annals.2020.102912 Link]\]
-
-- *Li, H.*, Liu, H., & Zhang, Z. (2020). \n
-Online persuasion of review emotional intensity: A text mining analysis of restaurant reviews. \n
-International Journal of Hospitality Management, 89. \n
-\[[https://doi.org/10.1016/j.ijhm.2020.102558 Link]\]
-
-- *Li, H.*, Meng, F., Jeong, M, & Zhang, Z. (2020). \n
-To follow others or be yourself? Social influence effects on online restaurant reviews. \n
-International Journal of Contemporary Hospitality Management, 32(3), 1067-1087. \n
-\[[https://doi.org/10.1108/ijchm-03-2019-0263 Link]\]
-
-- Xu, Y., *Li, H.*, Law, R., & Zhang, Z. (2020). \n
-Can receiving managerial response induce more user reviewing effort? An empirical investigation of hotel business. \n
-Tourism Management, 77. \n
-\[[https://doi.org/10.1016/j.tourman.2019.103982 Link]\]
-
-- *Li, H.*, Xie, K., & Zhang, Z. (2020). \n
-Effects of consumer experience and disconfirmation on the timing of online reviews: Field evidence from the restaurant business. \n
-International Journal of Hospitality Management, 84. \n
-\[[https://doi.org/10.1016/j.ijhm.2019.102344 Link]\]
-
-- *Li, H.*, Zhang, Z., Meng, F., & Zhang, Z. (2019). \n
-“When you write review” matters: The interactive effect of prior online reviews and review temporal distance on consumers’ restaurant evaluation. \n
-International Journal of Contemporary Hospitality Management, 31(3), 1273-1291. \n
-\[[https://doi.org/10.1108/ijchm-01-2018-0058 Link]\]
-
-- *Li, H.*, Wang, C., Meng, F., & Zhang, Z. (2019). \n
-Making restaurant reviews useful and/or enjoyable? The impacts of temporal, explanatory, and sensory Cues. \n
-International Journal of Hospitality Management, 83, 257-265. \n
-\[[https://doi.org/10.1016/j.ijhm.2018.11.002 Link]\]
-
-- Zhang, Z., *Li, H.\**, Meng, F., & Zhang, Z. (2019). \n
-The effect of management response similarity on online hotel booking: A text mining approach. \n
-International Journal of Contemporary Hospitality Management, 31(7), 2739-2758. \n
-\[[https://doi.org/10.1108/ijchm-09-2018-0740 Link]\]
-
-- Zhang, Z., Liang, S., *Li, H.*, & Zhang, Z. (2019). \n
-Booking now or later: Do online peer reviews matter?. \n
-International Journal of Hospitality Management, 77, 147-158. \n
-*ESI Highly Cited Paper (Top 1%)*. \[[https://doi.org/10.1016/j.ijhm.2018.06.024 Link]\]
-
-- Fang, L., *Li, H.*, & Li, M. (2019). \n
-Does the hotel location tell a true story? Evidence from Geographically Weighted Poisson Regression analysis of hotels in Hong Kong. \n
-Tourism Management, 72, 78-91. \n
-Media Coverages: Hotel Online, Pacific Asia Travel Association (PATA), Hsyndicate, Hospitality Net, International Hotel & Restaurant Association (IHRA), Hotel Technology Next Generation (HTNG), HITEC Bytes, AMFORHT, Travel News Hub, 4Hoteliers, Foodhospitalityindia.com, PineappleSearch.com, RestaurantNews.US, The International Association of Hotel General Managers, and Horizons-SHTM Magazine. \n
-\[[https://doi.org/10.1016/j.tourman.2018.11.010 Link]\]
-
--  Kubickova, M., Kirimhan, D., & *Li, H.* (2019). \n
-The impact of crises on hotel rooms’ demand in developing economies: The case of Terrorist Attacks of 9/11 and the Global Financial and Economic Crisis of 2008. \n
-Journal of Hospitality and Tourism Management, 38, 27-38. \n
-\[[https://doi.org/10.1016/j.jhtm.2018.10.002 Link]\]
-
-- Meng, F., Zhang P., *Li, H.\**, & So, K. F. (2019). \n
-Modeling precursors of impulsive tourist shopping behavior: Evidence from long-haul Chinese outbound tourists. \n
-International Journal of Tourism Research, 21(3), 344-358. \n
-\[[https://doi.org/10.1002/jtr.2266 Link]\]
-
-- Zhang, Z., *Li, H.*, Meng, F., & Xiao, S. (2018). \n
-Gender difference in restaurant online booking timing and the moderating effects of sell-out risk and review information type. \n
-Journal of Electronic Commerce Research, 19(3), 266-279. \n
-\[[http://www.jecr.org/node/557 Link]\]
-
-- *Li, H.\**, Goh, C., Hung, K., & Chen, J. L. (2018). \n
-Relative climate index and its effect on seasonal tourism demand. \n
-Journal of Travel Research, 57(2), 178-192. \n
-\[[https://doi.org/10.1177/0047287516687409 Link]\]
-
-- Liu, H., *Li, H.\**, Dipietro, R.B., & Levitt, J.A. (2018). \n
-The role of authenticity in mainstream ethnic restaurants: evidence from an Independent full-service Italian restaurant. \n
-International Journal of Contemporary Hospitality Management, 30(2), 1035-1053. \n
-\[[https://doi.org/10.1108/ijchm-08-2016-0410 Link]\]
-
-- *Li, H.*, Song, H., & Li, L. (2017). \n
-A dynamic panel data analysis of climate and tourism demand: Additional evidence. \n
-Journal of Travel Research, 56(2), 158-171. \n
-\[[https://doi.org/10.1177/0047287515626304 Link]\]
-
-- *Li, H.*, Zhang, Z., Meng, F., & Janakiraman, R. (2017). \n
-Is peer evaluation of consumer online reviews socially embedded? – An examination combining reviewer’s social network and social identity. \n
-International Journal of Hospitality Management, 67, 143-153. \n
-*Media Coverage:* Darla Moore School of Business, University of South Carolina, Moore School marketing professor’s research finds quasi-elitist social network within consumer review communities. \[[https://doi.org/10.1016/j.ijhm.2017.08.003 Link]\]
-
-- Kubickova. M., & *Li, H.\** (2017). \n
-Tourism competitiveness, government and TALC model: The evaluation of Costa Rica, Guatemala, and Honduras. \n
-International Journal of Tourism Research, 19(2), 223-234. \n
-*Top Download Article.* \[[https://doi.org/10.1002/jtr.2105 Link]\]
-
-- Li S.N., *Li, H.*, Song, H., Lundberg, C., & Shen, S. (2017). \n
-The economic impact of on-screen tourism: The case of the Lord of the Rings and the Hobbit. \n
-Tourism Management, 60, 177-187. \n
-\[[https://doi.org/10.1016/j.tourman.2016.11.023 Link]\]
-
-- Zhou, B., Yang, B., *Li, H.*, & Qu, H. (2017). \n
-The spillover effect of attractions: evidence from Eastern China. \n
-Tourism Economics, 23(4), 731–743. \n
-\[[https://doi.org/10.5367/te.2016.0541 Link]\]
-
-- Meng F., Zou, T., *Li, H.*, Ren, Y., & Zhang, P. (2016). \n
-International tourism hub: Function assessment and application. \n
-Tourism Economics, 22(6), 1225-1244. \n
-\[[https://doi.org/10.1177/1354816616670504 Link]\]
-
-- *Li, H.*, Chen, L., Li, G., & Goh, C. (2016). \n
-Tourism and regional income inequality: Evidence from China. \n
-Annals of Tourism Research, 58, 81-99. \n
-*Top cited ATR articles 2016-2018;* Media Coverage: China’s tourists: Economics, the environment and what they want, Cited by Journalist’s Resource: Research on today’s news topics. \[[https://doi.org/10.1016/j.annals.2016.02.001 Link]\]
-
-- *Li, H.*, Meng, F., & Zhang Z. (2016). \n
-Non-participation of domestic tourism: Analyzing the influence of discouraging factors. \n
-International Journal of Tourism Research, 18(6), 567-578. \n
-\[[https://doi.org/10.1002/jtr.2074 Link]\]
-
-- Zou, T., Meng, F., *Li, H.*, Zhang, P., & Ren, Y. (2016). \n
-Research note: Assessment index of international tourism hubs. \n
-Tourism Economics, 22(2), 324-330. \n
-\[[https://doi.org/10.5367/te.2016.0552 Link]\]
-
-- *Li, H.\**, Zhang, Z., & Goh, C. (2015). \n
-Analyzing non-participation in domestic tourism: a combined framework. \n
-Journal of Travel & Tourism Marketing, 32(4), 454-473. \n
-\[[https://doi.org/10.1080/10548408.2014.908160 Link]\]
-
-- *Li, H.\**, Goh, C., Zhang, H. Q., & Meng, F. (2015). \n
-Effect of tourism on balanced regional development: A dynamic Panel Data analysis in Coastal and inland China. \n
-Asia Pacific Journal of Tourism Research, 20(6), 694-713. \n
-\[[https://doi.org/10.1080/10941665.2014.930055 Link]\]
-
-- *Li, H.\**, Goh, C., & Zhang, Z. (2015). \n
-Is the growth of tourism-specialized economies sustainable? A case study of Sanya and Zhangjiajie in China. \n
-Journal of China Tourism Research, 11(1), 35-52. \n
-\[[https://doi.org/10.1080/19388160.2014.908758 Link]\]
-
-- Goh, C., *Li, H.\**, & Zhang, Q. (2015). \n
-Achieving balanced regional development in China: is domestic or international tourism more efficacious? \n
-Tourism Economics, 21(2), 369-386. \n
-\[[https://doi.org/10.5367/te.2013.0353 Link]\]
-
-- Zhang, Z., *Li, H.*, & Law, R. (2015). \n
-Differences and similarities in perceptions of hotel experience: The role of national cultures. \n
-Journal of Travel & Tourism Marketing, 32(sup1), S2-S14. \n
-\[[https://doi.org/10.1080/10548408.2014.959153 Link]\]
-
-- Zhang, Z., Zhang, Z., & *Li, H.* (2015). \n
-Predictors of the authenticity of Internet health rumours. \n
-Health Information & Libraries Journal, 32(3), 195-205. \n
-*Policy Coverage:* WHO public health research agenda for influenza: promoting the development and application of new public health tools, Cited by World Health Organization on 01 Jan 2017; *Top 30 most cited articles of this journal.* \[[https://doi.org/10.1111/hir.12115 Link]\]
-
-- Zhang, Z., Li, X., & *Li, H.* (2015). \n
-A quantitative approach for assessing the critical nodal and linear elements of a railway infrastructure. \n
-International Journal of Critical Infrastructure Protection, 8, 3-15. \n
-\[[https://doi.org/10.1016/j.ijcip.2014.11.001 Link]\]
-
-- Goh, C., *Li, H.\**, & Li, M. (2014). \n
-A comparative analysis of domestic and international tourism spatial distribution: Trends and impacts. \n
-Journal of China Tourism Research, 10(4), 388-413. \n
-\[[https://doi.org/10.1080/19388160.2014.906933 Link]\]
-
-- Ma, T., *Li, H.*, & Yu, X. (2015). \n
-A study on the mediating role of emotional labor between leadership climate and emotional commitment: A case of Dalian's catering service industry. \n
-Journal of Dongbei University of Finance and Economics, 2, 39-46.  (Chinese)
-
-- Long, J., & *Li, H.* (2012). \n
-An empirical study on domestic tourism consumption modes of urban residents in China. \n
-Geographical Research, 31 (1), 155-168. [CSSCI] (Chinese) \n
-\[[https://doi.org/10.11821/yj2012010015 Link]\]
-
-- Long, J, & *Li, H.\** (2012). \n
-Development strategy of island tourism in Liaoning: From the perspective of climate comfort. \n
-Resources Science, 34(5), 981-987. [CSSCI] (Chinese)
-
-- *LI, H.*, Long, J., & Cheng, S. (2012). \n
-The impact of tourist involvement on post-tour behavioral intentions under museums’ situation: Mediating effect of tourist experience quality. \n
-Journal of Beijing International Studies University, 3, 54-64. (Chinese) \n
-\[[https://doi.org/10.3969/j.issn.1003-6539.2012.03.009 Link]\]
-
-- Long, J., & *Li, H.* (2012). \n
-A study on the barriers and destination preference of citizens-not-traveling-recently. \n
-Tourism Science, 26(3), 54-66. [CSSCI] (Chinese) \n
-\[[https://doi.org/10.3969/j.issn.1006-575X.2012.03.006 Link]\]
-
-- Geng, S., & *LI, H.* (2012). \n
-Consumer decision-making behavior of event sports tourists: A conceptual framework. \n
-China Sport Science, 32(11), 27-33. [CSSCI] (Chinese) \n
-\[[https://doi.org/10.3969/j.issn.1000-677X.2012.11.003 Link]\]
-
-- Ma, G., Long, J., & *LI, H.* (2012). \n
-An empirical study on tourism destination choice factors of different personality seniors. \n
-Geographical Research, 31(11), 2185-2196. [CSSCI] (Chinese) \n
-\[[https://doi.org/10.11821/yj2012120006 Link]\]
-
-- *LI, H.* & Long, J. (2011). \n
-The functional mechanism of hotel frontline employee’s emotional dissonance, salary, promotion chances to job satisfaction and turnover intention. \n
-Journal of Beijing International Studies University, 11, 45-54. (Chinese) \n
-\[[https://doi.org/10.3969/j.issn.1003-6539.2011.11.007 Link]\]
-
-
-
-== Conference papers
-
-- Assaf, A., Falk, M., Jolly, P., *Li, H.*, Lu, L., Ma, E., Tracey, B., Rest, JP., & Vallimont, J. (2025). \n
-A Meaningful Path to Publication: Enhancing Rigor, Efficiency, and Impact with Registered Reports at JHTR. \n
-2025 ICHRIE Global Conference, Indianapolis, USA, June 18-20, 2025.
-
-
-- Seo, T., Liu, H., Hu, X., & *Li, H.* (2025). \n
-Travel Video Shooting Perspectives on Social Media: From My Side or Your Side? \n
-2025 Annual TTRA International Conference, Galway, Ireland, June 24-26, 2025.
-
-
-- Sun, S., Sun, H., Xu, H., *Li, H.*, & Wang, S. (2024). \n
-Persuasion of multimodal online reviews: A multisensory perspective. \n
-The 16th Annual Conference on Decision Sciences 第十六届决策科学学术年会, Hebei, China, June, 2024. \n
-*Outstanding Paper Award 优秀论文奖*.
-
-- Zhang, H., *Li, H.*, Zach, F., & Xiang, Z. (2024). \n
-Examining how Generative AI influences short-term rental marketing effectiveness. \n
-IMPACT2024, Hong Kong SAR, China, Oct 12-13, 2024.
-
-- Ma, J. & *Li, H.* (2024). \n
-Revolutionizing Hotel CRM: Harnessing the power of Generative AI. \n
-IMPACT2024, Hong Kong SAR, China, Oct 12-13, 2024.
-
-- Zhao, Q., *Li, H.*, & Jin, P. (2024). \n
-Uncovering spatiotemporal evolution of tourism competitiveness and its mechanism: Analysis integrating multi-source multimodal big data. \n
-IMPACT2024, Hong Kong SAR, China, Oct 12-13, 2024.
-
-- Sun, H., Xu, H., Sun, S., *Li, H.*, & Wang, S. (2024). \n
-The Impact of Multisensory Experience with Hotel Images on Sales. \n
-The 5th International Conference on Culture-oriented Science & Technology, Beijing, China, Aug 25-28, 2024.
-
-- Zhang, Z.\# & *Li, H.* (2024). \n
-The Isolation Impact of Virtual Reality on Experiences of Generation Z in Museum Context. \n
-2024 APacCHRIE Conference, Seoul, May 24-26.
-
-- Zhang, Z.\#, Yang, Y., Xiang, T., Cao, C., Li, Y., & *Li, H.* (2024). \n
-Factors Influencing Macao and Hong Kong Residents’ Travel Decision-Makings: A Case Study of Nuclear Effluent Discharges in Japan. \n
-2024 APacCHRIE Conference, Seoul, May 24-26.
-
-- Qiu, X, Hao, F., & *Li, H.* (2024). \n
-Customer experience quality and complexity in smart hotels: Findings from a mixed method approach. \n
-2024 APacCHRIE Conference, Seoul, May 24-26.
-
-- Qiu, X., Hao, F., & *Li, H.* (2024). \n
-Sustainable tourism research in China: Review of its evolution and new trends. \n
-2024 Global ESG Conference, Jeju, Korea, May 27-29.
-
-- Lee, J., Tsang, N., Sung, M., Wang, M., Shi, C., & *Li, H.* (2024). \n
-Developing and validating a scale for environmental, social, and governance (ESG) issues of Convention and Exhibition (C&E) centers in Hong Kong. \n
-2024 Global ESG Conference, Jeju, Korea, May 27-29.
-
-- Su, S.\#, Li, S., Tan, L., Yan, J., Gu, C., & *Li, H.* (2024). \n
-The Loneliness of Chinese Solo Female Tourists in Generation Z. \n
-The 20th Asia Pacific Forum for Graduate Students Research in Tourism, Phuket, Thailand, June 12-14.
-
-- *Li, H.*, Zhou, A., Zheng, K., Li, J., Zhang, J., & Xu, J. (2023). \n
-Restaurant survival prediction using deep learning: Does the variance of customer-generated online reviews matter? \n
-IMPACT Conference 2023, Hong Kong, Dec 7–8.
-
-- Gao, H., *Li, H.*, & Song, H. (2023). \n
-Time- and Feature-Variating Combination Forecasting of Tourism Demand: An Ensemble Learning-Based Meta-Learner Method. \n
-The 3rd Global Congress of Special Interest Tourism & Hospitality, Macau, Nov 10–12.
-
-- Xi, J., *Li, H.*, & Cai, D. (2023). \n
-Utilitarian vs. hedonic value: Impact of hotel cover picture content on customers’ willingness to pay. \n
-The 3rd Global Congress of Special Interest Tourism & Hospitality, Macau, Nov 10–12.
-
-- *Li, H.*, Xu, J., Zhang, J., & Zhang, W.\# (2023). \n
-The role of consumer-generated photos in hotel demand forecasting: an artificial intelligence approach. \n
-Asia Pacific Tourism Association Annual Conference 2023, Chiang Mai, Thailand, July 5–7.
-
-- Gao, H., *Li, H.*, & Song, H. (2023). \n
-Combination forecasts of tourism demand using search intensity indices data: An ensemble learning based meta learner. \n
-Asia Pacific Tourism Association Annual Conference 2023, Chiang Mai, Thailand, July 5–7.
-
-- Ji, H., *Li, H.*, Zhang, L., Cai, D., & Gao, H. (2023). \n
-What drives consumers to post more visual contents in online reviews? Big data evidence from restaurant reviews. \n
-The 28th Annual Graduate Student Research Conference in Hospitality and Tourism, Orange, CA, USA, January 6–7, 2023.
-
-- Cai, D., *Li, H.*, Zhang, L., & Xu, X. (2023). \n
-Exploring restaurant review manipulation: causes, behaviors, and responses from a tripartite perspective. \n
-The 28th Annual Graduate Student Research Conference in Hospitality and Tourism, Orange, CA, USA, January 6–7, 2023.
-
-- *Li, H.*, Gao, H., & Song, H. (2022). \n
-Monitoring and forecasting tourism demand using online search traffic and social media data. \n
-The 5th Global Tourism & Hospitality Conference, Hong Kong SAR, China, June 12-14.
-
-- Cai, D.\#, Ji, H.\#, Wang, Q.\#, Gao, H.\#, & *Li, H.* (2022). \n
-Effects of customer-generated visual content. \n
-The 27th Annual Graduate Student Research Conference in Hospitality and Tourism, Huston, Texas, USA, January 7-8. \n
-*Best Paper Award Nominee*
-
-- Cai, D.\#, Wang, Q.\#, & *Li, H.* (2022). \n
-Does beauty always prevail? evidence from peer-to-peer sharing accommodation markets. \n
-The 27th Annual Graduate Student Research Conference in Hospitality and Tourism, Huston, Texas, USA, January 7-8.
-
-- Cai, D.\#, *Li, H.*, & Gao, H.\# (2021). \n
-Multisensory Marketing on wine tourism: Case Studies of Rioja and Ribera del Duero in Spain. \n
-2021 APacCHRIE Conference, Singapore, June 2-4.
-
-- Zhang, X., Meng, F., & *Li, H.* (2021). \n
-How do I like the host’s photo? The effect of visual cue on guests’ perception of hosts and behavioral intention. \n
-The 26th Annual Graduate Student Research Conference in Hospitality and Tourism, Huston, Texas, USA, January 7-9.
-
-- Zhang, X., Meng, F., & *Li, H.* (2020). \n
-How local’s attitude contributes to tourist’s place attachment and well-being? \n
-The 25th Annual Graduate Student Research Conference in Hospitality and Tourism, Las Vegas, USA, January 3-5.
-
-- *Li, H.* & Meng, F. (2019). \n
-The impact of disconfirmation on consumers’ willingness to post online reviews. \n
-International conference on Tourism and Retail Management 2019, Tianjin, China, October 27-28.
-
-- *Li, H.* & Meng, F. (2019). \n
-When your experience deviates from others’: Exploring the impact of disconfirmation on consumers’ online review behavior. \n
-2019 APacCHRIE & EuroCHRIE Joint Conference, Hong Kong, May 22-25.
-
-- *Li, H.*, Meng, F., & Jeong, M. (2019). \n
-An examination of social influence on online reviews – the case of Yelp. \n
-International Travel and Tourism Research Association (TTRA) 2019 Annual Conference. Melbourne, Australia, June 25-27, 2019.
-
-- Kubickova. M., *Li, H.*, & Kirimhan, D. (2018). \n
-Managing hotel room demand during crises: The case of developing economies. \n
-EuroCHRIE 2018 Conference, Dublin, Ireland, November 7-9. \n
-*One of the three nominees for the Institut Paul Boscuse Research Award*
-
-- Meng, F., *Li, H.*, Wang, C., & Zhang, Z. (2018). \n
-Making restaurant reviews useful and/or enjoyable? The impacts of temporal, explanatory, and sensory Cues. \n
-International conference on Tourism and Retail Management 2018, Macao, China, December 3-4.
-
-- Liu, H. & *Li, H.* (2018). \n
-How review emotional content influences consumer response toward online reviews: Roles of review length and reviewer expertise. \n
-16th APacCHRIE Conference, Guangzhou, China, May 31–June 2.
-
-- *Li, H.*, Meng, F., Zhang, Z., & Zhang, Z. (2018). \n
-To follow others or be yourself? Effect of temporal distance in online reviews. \n
-The 23th Annual Graduate Student Research Conference in Hospitality and Tourism, Fort Worth, Texas, USA, January 3-5.
-
-- *Li, H.* & Meng, F. (2018). \n
-Exploring the impact of “disconfirmation” on customer willingness to post online reviews. \n
-The 23th Annual Graduate Student Research Conference in Hospitality and Tourism, Fort Worth, Texas, USA, January 3-5.
-
-- *Li, H.*, Zhang, Z., Meng, F., & Li, S.N. (2017). \n
-Gender difference in advance online restaurant booking behavior: A big data approach. \n
-The 22th Annual Graduate Student Research Conference in Hospitality and Tourism, Huston, USA, January 5-7.
-
-- *Li, H.*, Zhang, Z., Janakiraman, R., & Meng, F. (2016). \n
-How review sentiment and readability affect online peer evaluation votes? – An examination combining reviewer’s social identity and social network. \n
-International Travel and Tourism Research Association (TTRA) Annual Conference. Vail, Colorado, USA, Jun 14-16. \n
-*Top 3 Finalist/nominee for the Best Paper Award*
-
-- *Li, H.*, Meng, F., Hudson, S., & Cárdenas D.A. (2016). \n
-Destination branding incongruity from stakeholder perspective: Theoretical framework and empirical evidence. \n
-International TTRA Annual Conference. Vail, Colorado, USA, Jun 14-16, 2016.
-
-- Li, S.N., *Li, H.*, Song, H., Lundberg, C., & Shen, S. (2016). \n
-The economic impact of film tourism: The case of the Lord of the Rings and Hobbit. \n
-International TTRA Annual Conference. Vail, Colorado, USA, Jun 14-16.
-
-- Liu, H., *Li, H.*, & Dipietro, R.B. (2016). \n
-Impact of perceived authenticity: A case study of an independent Italian restaurant. \n
-The 21th Annual Graduate Student Research Conference in Hospitality and Tourism, Philadephia, USA, January.
-
-- *Li, H.*, Chen, J, & Li, G. (2015). \n
-Economic development and regional inequality in China: What role does tourism play? \n
-3rd World Research Summit for Tourism and Hospitality and 1rst USA-China Tourism Research Summit, Florida, USA, December 15-19. \n
-*Best Paper Award*
-
-- Meng, F., Zhang P., & *Li, H.* (2015). \n
-Modeling precursors of impulsive tourist shopping behavior: evidence from long-haul Chinese outbound tourists. \n
-3rd World Research Summit for Tourism and Hospitality and 1rst USA-China Tourism Research Summit, Florida, USA, December 15-19.
-
-- Zhou, B., Yang, B., & *Li, H.* (2015). \n
-The spatial spillover effect of tourist attractions. \n
-The 5th International Conference on Tourism and Hospitality between China–Spain. Tianjin, China, September 3-6.
-
-- *Li, H.*, Chen, J, & Li, G. (2015). \n
-How does tourism development contribute to regional income inequality? A case of China. \n
-The 5th Conference of the International Association for Tourism Economics, Hong Kong, June 30-July 2.
-
-- Zou, T., Ren, Y., *Li, H.*, Meng, F., & Zhang, P. (2015). \n
-Assessment index of international tourism hub and its application. \n
-The 5th Conference of the International Association for Tourism Economics, Hong Kong, June 30-July 2.
-
-- *Li, H.*, Song, H., & Meng, F. (2015). \n
-Effect of home climate on tourism demand at city-level destinations. \n
-The 20th Annual Graduate Student Research Conference in Hospitality and Tourism, Florida, USA, January 8-11.
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/13683500.2023.2216882 Tourism demand forecasting based on user-generated images on OTA platforms]{{</span>}} {{<span class="byline">}}Ma, S., *Li, H.*, Hu, M., Yang, H., & Gan, R.{{</span>}} {{<span class="venue">}}Current Issues in Tourism, 27(11), 1814-1833.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.annals.2023.103667 Tourism forecasting with granular sentiment analysis]{{</span>}} {{<span class="byline">}}*Li, H.*, Gao, H.\*\#, & Song, H.{{</span>}} {{<span class="venue">}}Annals of Tourism Research, 103, 103667.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2023.103605 Competition and restaurant online review manipulations: A dynamic panel data analysis]{{</span>}} {{<span class="byline">}}*Li, H.*, Ji, H.\#, Luo, J. M., & Zhang, Z.\*{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 115, 103605.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/IJCHM-03-2022-0291 Information enhancement or hindrance? Unveiling the impacts of user-generated photos in online reviews]{{</span>}} {{<span class="byline">}}*Li, H.*, Zhang, L., Guo, R.\#, Ji, H.\#, & Yu, B. X.{{</span>}} {{<span class="venue">}}International Journal of Contemporary Hospitality Management, 35(7), 2322-2351.{{</span>}}
+
+- {{<span id="work-restaurant-sentiment"></span>}}{{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2022.104707 Restaurant survival prediction using customer-generated content: An aspect-based sentiment analysis of online reviews]{{</span>}} {{<span class="byline">}}*Li, H.*, Yu, B. X. B., Li, G., & Gao, H.\*\#{{</span>}} {{<span class="venue">}}Tourism Management, 96, 104707.{{</span>}} {{<span class="work-notes">}}*ESI Highly Cited Paper (Top 1%)*.{{</span>}} {{<span class="work-tools">}}[media.html\#restaurant-sentiment Media coverage]{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2022.104714 Research on user-generated photos in tourism and hospitality: A systematic review and way forward]{{</span>}} {{<span class="byline">}}*Li, H.*, Zhang, L.\*\#, & Hsu, C. H.{{</span>}} {{<span class="venue">}}Tourism Management, 96, 104714.{{</span>}} {{<span class="work-notes">}}*ESI Highly Cited Paper (Top 1%)*.{{</span>}}
+
+- {{<span id="work-host-photos"></span>}}{{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.annals.2022.103510 Do looks matter for hosts on the peer-to-peer sharing accommodation market?]{{</span>}} {{<span class="byline">}}*Li, H.*, Wang, Q.\#, Li, G., & Cai, D.\*\#{{</span>}} {{<span class="venue">}}Annals of Tourism Research, 98, 103510.{{</span>}} {{<span class="work-notes">}}Also featured in Research Horizons, SHTM LinkedIn and PolyU SHTM WeChat.{{</span>}} {{<span class="work-tools">}}[media.html\#host-photos Media coverage]{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}[https://lydk.bisu.edu.cn/CN/Y2023/V7/I5/1 科技赋能旅游业高质量发展: 实践路径与研究议题]{{</span>}} {{<span class="byline">}}陈晔, 马季振\#, *李恒云*, 张坤, 陈刚, 金颖\#, ... & 潘冰.{{</span>}} {{<span class="venue">}}旅游导刊, 1-22. (All authors are Joint-first authors, invited paper){{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/10963480211030313 Are Hotel Guests Altruistic? How Positive Review Disconfirmation Affects Consumers’ Online Review Behavior]{{</span>}} {{<span class="byline">}}*Li, H.\**, Meng, F., & Hudson, S.{{</span>}} {{<span class="venue">}}Journal of Hospitality & Tourism Research, 47, 528–548.{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2022.103337 Restaurants’ motivations to solicit fake reviews: A competition perspective]{{</span>}} {{<span class="byline">}}Zhang, Z., Li, Y., *Li, H.*, & Zhang, Z.{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 107, 103337.{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}[https://www.sciencedirect.com/science/article/pii/S0261517722002205 Is a picture worth a thousand words? Understanding the role of review photo sentiment and photo-text sentiment disparity using deep learning algorithms]{{</span>}} {{<span class="byline">}}*Li, H.*, Ji, H.\*\#, Liu, H., Cai, D.\#, & Gao, H.\#{{</span>}} {{<span class="venue">}}Tourism Management, 92, 104559.{{</span>}} {{<span class="work-notes">}}*ESI Highly Cited Paper (Top 1%)*. Invited to present at IMPACT2022 Conference.{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/0047287521995253 Are You Happy for Me? How Sharing Positive Tourism Experiences through Social Media Affects Posttrip Evaluations]{{</span>}} {{<span class="byline">}}*Li, H.\**, Meng, F., & Zhang, X.{{</span>}} {{<span class="venue">}}Journal of Travel Research, 61(3), 477-492. (Authors contributed equally){{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2022.104490 Tourism demand forecasting using tourist-generated online review data]{{</span>}} {{<span class="byline">}}Hu, M., *Li, H.\**, Song, H., Li, X., & Law, R.{{</span>}} {{<span class="venue">}}Tourism Management, 90, 104490.{{</span>}} {{<span class="work-notes">}}*ESI Highly Cited Paper (Top 1%)*.{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/00472875211000447 Mitigating tourism social costs during a pandemic: Evaluating residents’ perceptions and behavioral intentions]{{</span>}} {{<span class="byline">}}Li, SN., *Li, H.\**, Song, H., Chen, M.{{</span>}} {{<span class="venue">}}Journal of Travel Research, 61(3), 493-510.{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2021.103090 How rainy-day blues affect customers’ evaluation behavior: Evidence from online reviews]{{</span>}} {{<span class="byline">}}Zhang, Z., Qiao, S., *Li, H.*, & Zhang, Z.{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 100, 103090.{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/10548408.2022.2044970 Can the amount of information and information presentation reduce choice overload? An empirical study of online hotel booking]{{</span>}} {{<span class="byline">}}Guo, R.\#, & *Li, H.\**{{</span>}} {{<span class="venue">}}Journal of Travel & Tourism Marketing, 39(1), 87-108.{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/10548408.2022.2061672 Anthropomorphism and OTA chatbot adoption: A mixed methods study]{{</span>}} {{<span class="byline">}}Cai, D.\#, *Li, H.\**, & Law, R.{{</span>}} {{<span class="venue">}}Journal of Travel & Tourism Marketing, 39(2), 228-255.{{</span>}} {{<span class="work-notes">}}*ESI Highly Cited Paper (Top 1%)*.{{</span>}}
+
+- {{<span class="work-title">}}[https://doi.org/10.1080/19388160.2022.2049943 Big Data in China Tourism Research: A Systematic Review of Publications from English Journals]{{</span>}} {{<span class="byline">}}*Li, H.*, Wang, Q.\#, Zhang, L.\#, & Cai, D.\# (2022){{</span>}} {{<span class="venue">}}Journal of China Tourism Research, 18(3), 453-471. (Invited review paper){{</span>}}
+
+- {{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2020.102729 Can time soften your opinion? The influence of consumer experience valence and review device type on restaurant evaluation]{{</span>}} {{<span class="byline">}}*Li, H.*, Qi, R., Liu, H., Meng, F., & Zhang, Z. (2021){{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 92, 102729.{{</span>}}
+
+- {{<span id="work-search-queries"></span>}}{{<span class="work-year">}}2021{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/0047287520934871 Machine Learning in Internet Search Query Selection for Tourism Forecasting]{{</span>}} {{<span class="byline">}}Li, X., *Li, H.\**, Pan, B., & Law, R.{{</span>}} {{<span class="venue">}}Journal of Travel Research, 60(6), 1213-1231.{{</span>}}
+
+- {{<span class="work-year">}}2021{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/ijchm-06-2020-0559 Which search queries are more powerful in tourism demand forecasting: Searches via mobile device or PC?]{{</span>}} {{<span class="byline">}}Hu, M., Xiao, M., & *Li, H.\**{{</span>}} {{<span class="venue">}}International Journal of Contemporary Hospitality Management, 33(6), 2022-2043. (Three authors contributed equally){{</span>}}
+
+- {{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2020.102805 Not all words are beneficial: The impact of management response contents on customer engagement behavior]{{</span>}} {{<span class="byline">}}Zhang, Z., *Li, H.*, Yang, Y., & Xu, Y. (2021){{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 93, 102805.{{</span>}}
+
+- {{<span class="work-year">}}2020{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/ijchm-03-2020-0234 How does review disconfirmation influence customer online review behavior? A mixed-method investigation]{{</span>}} {{<span class="byline">}}*Li, H.\**, Meng, F., & Pan, B.{{</span>}} {{<span class="venue">}}International Journal of Contemporary Hospitality Management, 32(11), 3685-3703.{{</span>}}
+
+- {{<span class="work-year">}}2020{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.annals.2020.102912 Forecasting tourism demand with multisource big data]{{</span>}} {{<span class="byline">}}*Li, H.*, Hu, M., & Li, G.{{</span>}} {{<span class="venue">}}Annals of Tourism Research, 83, 102912.{{</span>}} {{<span class="work-notes">}}*ESI Highly Cited Paper (Top 1%)*. Also featured on SHTM\+ICON LinkedIn and PolyU SHTM WeChat.{{</span>}}
+
+- {{<span class="work-year">}}2020{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2020.102558 Online persuasion of review emotional intensity: A text mining analysis of restaurant reviews]{{</span>}} {{<span class="byline">}}*Li, H.*, Liu, H., & Zhang, Z.{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 89, 102558.{{</span>}}
+
+- {{<span class="work-year">}}2020{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/ijchm-03-2019-0263 To follow others or be yourself? Social influence in online restaurant reviews]{{</span>}} {{<span class="byline">}}*Li, H.*, Meng, F., Jeong, M, & Zhang, Z.{{</span>}} {{<span class="venue">}}International Journal of Contemporary Hospitality Management, 32(3), 1067-1087.{{</span>}}
+
+- {{<span class="work-year">}}2020{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2019.103982 Can receiving managerial responses induce more user reviewing effort? A mixed method investigation in hotel industry]{{</span>}} {{<span class="byline">}}Xu, Y., *Li, H.*, Law, R., & Zhang, Z.{{</span>}} {{<span class="venue">}}Tourism Management, 77, 103982.{{</span>}}
+
+- {{<span class="work-year">}}2020{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2019.102344 The effects of consumer experience and disconfirmation on the timing of online review: Field evidence from the restaurant business]{{</span>}} {{<span class="byline">}}*Li, H.*, Xie, K., & Zhang, Z.{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 84, 102344.{{</span>}}
+
+- {{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/ijchm-01-2018-0058 “When you write review” matters: The interactive effect of prior online reviews and review temporal distance on consumers’ restaurant evaluation]{{</span>}} {{<span class="byline">}}*Li, H.*, Zhang, Z., Meng, F., & Zhang, Z.{{</span>}} {{<span class="venue">}}International Journal of Contemporary Hospitality Management, 31(3), 1273-1291.{{</span>}}
+
+- {{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2018.11.002 Making restaurant reviews useful and/or enjoyable? The impacts of temporal, explanatory, and sensory Cues]{{</span>}} {{<span class="byline">}}*Li, H.*, Wang, C., Meng, F., & Zhang, Z.{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 83, 257-265.{{</span>}}
+
+- {{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/ijchm-09-2018-0740 The effect of management response similarity on online hotel booking: Field evidence from Expedia]{{</span>}} {{<span class="byline">}}Zhang, Z., *Li, H.\**, Meng, F., & Li, Y.{{</span>}} {{<span class="venue">}}International Journal of Contemporary Hospitality Management, 31(7), 2739-2758.{{</span>}}
+
+- {{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2018.06.024 Booking now or later: Do online peer reviews matter?]{{</span>}} {{<span class="byline">}}Zhang, Z., Liang, S., *Li, H.*, & Zhang, Z.{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 77, 147-158.{{</span>}} {{<span class="work-notes">}}*ESI Highly Cited Paper (Top 1%)*.{{</span>}}
+
+- {{<span id="work-hotel-location"></span>}}{{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2018.11.010 Does hotel location tell a true story? Evidence from geographically weighted regression analysis of hotels in Hong Kong]{{</span>}} {{<span class="byline">}}Fang, L., *Li, H.*, & Li, M.{{</span>}} {{<span class="venue">}}Tourism Management, 72, 78-91.{{</span>}} {{<span class="work-notes">}}Other outlets listed in the original publication record include Hsyndicate, International Hotel & Restaurant Association (IHRA), Hotel Technology Next Generation (HTNG), HITEC Bytes, AMFORHT, Foodhospitalityindia.com, PineappleSearch.com, RestaurantNews.US and the International Association of Hotel General Managers.{{</span>}} {{<span class="work-tools">}}[media.html\#hotel-location Media coverage]{{</span>}}
+
+- {{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.jhtm.2018.10.002 The impact of crises on hotel rooms' demand in developing economies: The case of terrorist attacks of 9\/11 and the global financial crisis of 2008]{{</span>}} {{<span class="byline">}}Kubickova, M., Kirimhan, D., & *Li, H.*{{</span>}} {{<span class="venue">}}Journal of Hospitality and Tourism Management, 38, 27-38.{{</span>}}
+
+- {{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1002/jtr.2266 Modeling precursors of impulsive tourist shopping behavior: Evidence from long-haul Chinese outbound tourists]{{</span>}} {{<span class="byline">}}Meng, F., Zhang P., *Li, H.\**, & So, K. F.{{</span>}} {{<span class="venue">}}International Journal of Tourism Research, 21(3), 344-358.{{</span>}}
+
+- {{<span class="work-year">}}2018{{</span>}}{{<span class="work-title">}}[http://www.jecr.org/node/557 Gender difference in restaurant online booking timing and the moderating effects of sell-out risk and review information type]{{</span>}} {{<span class="byline">}}Zhang, Z., *Li, H.*, Meng, F., & Xiao, S.{{</span>}} {{<span class="venue">}}Journal of Electronic Commerce Research, 19(3), 266-279.{{</span>}}
+
+- {{<span class="work-year">}}2018{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/0047287516687409 Relative climate index and its effect on seasonal tourism demand]{{</span>}} {{<span class="byline">}}*Li, H.\**, Goh, C., Hung, K., & Chen, J. L.{{</span>}} {{<span class="venue">}}Journal of Travel Research, 57(2), 178-192.{{</span>}}
+
+- {{<span class="work-year">}}2018{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1108/ijchm-08-2016-0410 The role of authenticity in mainstream ethnic restaurants: evidence from an Independent full-service Italian restaurant]{{</span>}} {{<span class="byline">}}Liu, H., *Li, H.\**, Dipietro, R.B., & Levitt, J.A.{{</span>}} {{<span class="venue">}}International Journal of Contemporary Hospitality Management, 30(2), 1035-1053.{{</span>}}
+
+- {{<span class="work-year">}}2017{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/0047287515626304 A dynamic panel data analysis of climate and tourism demand: Additional evidence]{{</span>}} {{<span class="byline">}}*Li, H.*, Song, H., & Li, L.{{</span>}} {{<span class="venue">}}Journal of Travel Research, 56(2), 158-171.{{</span>}}
+
+- {{<span id="work-review-networks"></span>}}{{<span class="work-year">}}2017{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijhm.2017.08.003 Is peer evaluation of consumer online reviews socially embedded? – An examination combining reviewer’s social network and social identity]{{</span>}} {{<span class="byline">}}*Li, H.*, Zhang, Z., Meng, F., & Janakiraman, R.{{</span>}} {{<span class="venue">}}International Journal of Hospitality Management, 67, 143-153.{{</span>}} {{<span class="work-tools">}}[media.html\#review-networks Media coverage]{{</span>}}
+
+- {{<span class="work-year">}}2017{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1002/jtr.2105 Tourism Competitiveness, Government and Tourism Area Life Cycle (TALC) Model: The Evaluation of Costa Rica, Guatemala and Honduras]{{</span>}} {{<span class="byline">}}Kubickova, M., & *Li, H.\**{{</span>}} {{<span class="venue">}}International Journal of Tourism Research, 19(2), 223-234.{{</span>}} {{<span class="work-notes">}}*Top Download Article.*{{</span>}}
+
+- {{<span id="work-screen-tourism"></span>}}{{<span class="work-year">}}2017{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.tourman.2016.11.023 The economic impact of on-screen tourism: The case of The Lord of the Rings and the Hobbit]{{</span>}} {{<span class="byline">}}Li, S. N., *Li, H.*, Song, H., Lundberg, C., & Shen, S.{{</span>}} {{<span class="venue">}}Tourism Management, 60, 177-187.{{</span>}} {{<span class="work-tools">}}[media.html\#screen-tourism Media coverage]{{</span>}}
+
+- {{<span class="work-year">}}2017{{</span>}}{{<span class="work-title">}}[https://doi.org/10.5367/te.2016.0541 The spillover effect of attractions: evidence from Eastern China]{{</span>}} {{<span class="byline">}}Zhou, B., Yang, B., *Li, H.*, & Qu, H.{{</span>}} {{<span class="venue">}}Tourism Economics, 23(4), 731–743.{{</span>}}
+
+- {{<span class="work-year">}}2016{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1177/1354816616670504 International tourism hub: Function assessment and application]{{</span>}} {{<span class="byline">}}Meng F., Zou, T., *Li, H.*, Ren, Y., & Zhang, P.{{</span>}} {{<span class="venue">}}Tourism Economics, 22(6), 1225-1244.{{</span>}}
+
+- {{<span id="work-tourism-inequality"></span>}}{{<span class="work-year">}}2016{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.annals.2016.02.001 Tourism and regional income inequality: Evidence from China]{{</span>}} {{<span class="byline">}}*Li, H.*, Chen, J. L., Li, G., & Goh, C.{{</span>}} {{<span class="venue">}}Annals of Tourism Research, 58, 81-99.{{</span>}} {{<span class="work-notes">}}*Top cited ATR articles, 2016–2018*.{{</span>}} {{<span class="work-tools">}}[media.html\#tourism-inequality Media coverage]{{</span>}}
+
+- {{<span class="work-year">}}2016{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1002/jtr.2074 Non-participation of domestic tourism: Analyzing the influence of discouraging factors]{{</span>}} {{<span class="byline">}}*Li, H.*, Meng, F., & Zhang Z.{{</span>}} {{<span class="venue">}}International Journal of Tourism Research, 18(6), 567-578.{{</span>}}
+
+- {{<span class="work-year">}}2016{{</span>}}{{<span class="work-title">}}[https://doi.org/10.5367/te.2016.0552 Research note: Assessment index of international tourism hubs]{{</span>}} {{<span class="byline">}}Zou, T., Meng, F., *Li, H.*, Zhang, P., & Ren, Y.{{</span>}} {{<span class="venue">}}Tourism Economics, 22(2), 324-330.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/10548408.2014.908160 Analyzing non-participation in domestic tourism: a combined framework]{{</span>}} {{<span class="byline">}}*Li, H.\**, Zhang, Z., & Goh, C.{{</span>}} {{<span class="venue">}}Journal of Travel & Tourism Marketing, 32(4), 454-473.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/10941665.2014.930055 Effect of tourism on balanced regional development: A dynamic Panel Data analysis in Coastal and inland China]{{</span>}} {{<span class="byline">}}*Li, H.\**, Goh, C., Zhang, H. Q., & Meng, F.{{</span>}} {{<span class="venue">}}Asia Pacific Journal of Tourism Research, 20(6), 694-713.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/19388160.2014.908758 Is the Growth of Tourism-specialised Economies Sustainable? A Case Study of Sanya and Zhangjiajie in China]{{</span>}} {{<span class="byline">}}*Li, H.\**, Goh, C., & Zhang, Z.{{</span>}} {{<span class="venue">}}Journal of China Tourism Research, 11(1), 35-52.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}[https://doi.org/10.5367/te.2013.0353 Achieving balanced regional development in China: is domestic or international tourism more efficacious?]{{</span>}} {{<span class="byline">}}Goh, C., *Li, H.\**, & Zhang, Q.{{</span>}} {{<span class="venue">}}Tourism Economics, 21(2), 369-386.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/10548408.2014.959153 Differences and similarities in perceptions of hotel experience: The role of national cultures]{{</span>}} {{<span class="byline">}}Zhang, Z., *Li, H.*, & Law, R.{{</span>}} {{<span class="venue">}}Journal of Travel & Tourism Marketing, 32(sup1), S2-S14.{{</span>}}
+
+- {{<span id="work-health-rumours"></span>}}{{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1111/hir.12115 Predictors of the authenticity of Internet health rumours]{{</span>}} {{<span class="byline">}}Zhang, Z., Zhang, Z., & *Li, H.*{{</span>}} {{<span class="venue">}}Health Information & Libraries Journal, 32(3), 195-205.{{</span>}} {{<span class="work-notes">}}The World Health Organization cited this paper in its 2017 public health research agenda for influenza. *Top 30 most cited articles of this journal.*{{</span>}} {{<span class="work-tools">}}[media.html\#health-rumours Media coverage]{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1016/j.ijcip.2014.11.001 A quantitative approach for assessing the critical nodal and linear elements of a railway infrastructure]{{</span>}} {{<span class="byline">}}Zhang, Z., Li, X., & *Li, H.*{{</span>}} {{<span class="venue">}}International Journal of Critical Infrastructure Protection, 8, 3-15.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}A study on the mediating role of emotional labor between leadership climate and emotional commitment: A case of Dalian's catering service industry{{</span>}} {{<span class="byline">}}Ma, T., *Li, H.*, & Yu, X.{{</span>}} {{<span class="venue">}}Journal of Dongbei University of Finance and Economics, 2, 39-46.  (Chinese){{</span>}}
+
+- {{<span class="work-year">}}2014{{</span>}}{{<span class="work-title">}}[https://doi.org/10.1080/19388160.2014.906933 A comparative analysis of domestic and international tourism spatial distribution: Trends and impacts]{{</span>}} {{<span class="byline">}}Goh, C., *Li, H.\**, & Li, M.{{</span>}} {{<span class="venue">}}Journal of China Tourism Research, 10(4), 388-413.{{</span>}}
+
+- {{<span class="work-year">}}2012{{</span>}}{{<span class="work-title">}}[https://doi.org/10.11821/yj2012010015 An empirical study on domestic tourism consumption modes of urban residents in China]{{</span>}} {{<span class="byline">}}Long, J., & *Li, H.*{{</span>}} {{<span class="venue">}}Geographical Research, 31 (1), 155-168. \[CSSCI\] (Chinese){{</span>}}
+
+- {{<span class="work-year">}}2012{{</span>}}{{<span class="work-title">}}Development strategy of island tourism in Liaoning: From the perspective of climate comfort{{</span>}} {{<span class="byline">}}Long, J, & *Li, H.\**{{</span>}} {{<span class="venue">}}Resources Science, 34(5), 981-987. \[CSSCI\] (Chinese){{</span>}}
+
+- {{<span class="work-year">}}2012{{</span>}}{{<span class="work-title">}}[https://doi.org/10.3969/j.issn.1003-6539.2012.03.009 The impact of tourist involvement on post-tour behavioral intentions under museums’ situation: Mediating effect of tourist experience quality]{{</span>}} {{<span class="byline">}}*LI, H.*, Long, J., & Cheng, S.{{</span>}} {{<span class="venue">}}Journal of Beijing International Studies University, 3, 54-64. (Chinese){{</span>}}
+
+- {{<span class="work-year">}}2012{{</span>}}{{<span class="work-title">}}[https://doi.org/10.3969/j.issn.1006-575X.2012.03.006 A study on the barriers and destination preference of citizens-not-traveling-recently]{{</span>}} {{<span class="byline">}}Long, J., & *Li, H.*{{</span>}} {{<span class="venue">}}Tourism Science, 26(3), 54-66. \[CSSCI\] (Chinese){{</span>}}
+
+- {{<span class="work-year">}}2012{{</span>}}{{<span class="work-title">}}[https://doi.org/10.3969/j.issn.1000-677X.2012.11.003 Consumer decision-making behavior of event sports tourists: A conceptual framework]{{</span>}} {{<span class="byline">}}Geng, S., & *LI, H.*{{</span>}} {{<span class="venue">}}China Sport Science, 32(11), 27-33. \[CSSCI\] (Chinese){{</span>}}
+
+- {{<span class="work-year">}}2012{{</span>}}{{<span class="work-title">}}[https://doi.org/10.11821/yj2012120006 An empirical study on tourism destination choice factors of different personality seniors]{{</span>}} {{<span class="byline">}}Ma, G., Long, J., & *LI, H.*{{</span>}} {{<span class="venue">}}Geographical Research, 31(11), 2185-2196. \[CSSCI\] (Chinese){{</span>}}
+
+- {{<span class="work-year">}}2011{{</span>}}{{<span class="work-title">}}[https://doi.org/10.3969/j.issn.1003-6539.2011.11.007 The functional mechanism of hotel frontline employee’s emotional dissonance, salary, promotion chances to job satisfaction and turnover intention]{{</span>}} {{<span class="byline">}}*LI, H.* & Long, J.{{</span>}} {{<span class="venue">}}Journal of Beijing International Studies University, 11, 45-54. (Chinese){{</span>}}
+
+== {{<span id="conferences">}}Conference Papers{{</span>}}
+
+- {{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}A Meaningful Path to Publication: Enhancing Rigor, Efficiency, and Impact with Registered Reports at JHTR{{</span>}} {{<span class="byline">}}Assaf, A., Falk, M., Jolly, P., *Li, H.*, Lu, L., Ma, E., Tracey, B., Rest, JP., & Vallimont, J.{{</span>}} {{<span class="venue">}}2025 ICHRIE Global Conference, Indianapolis, USA, June 18–20, 2025.{{</span>}}
+
+- {{<span class="work-year">}}2025{{</span>}}{{<span class="work-title">}}Travel Video Shooting Perspectives on Social Media: From My Side or Your Side?{{</span>}} {{<span class="byline">}}Seo, T., Liu, H., Hu, X., & *Li, H.*{{</span>}} {{<span class="venue">}}2025 Annual TTRA International Conference, Galway, Ireland, June 24–26, 2025.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}Persuasion of multimodal online reviews: A multisensory perspective{{</span>}} {{<span class="byline">}}Sun, S., Sun, H., Xu, H., *Li, H.*, & Wang, S.{{</span>}} {{<span class="venue">}}The 16th Annual Conference on Decision Sciences 第十六届决策科学学术年会, Hebei, China, June 2024.{{</span>}} {{<span class="work-notes">}}*Outstanding Paper Award 优秀论文奖*.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}Examining how Generative AI influences short-term rental marketing effectiveness{{</span>}} {{<span class="byline">}}Zhang, H., *Li, H.*, Zach, F., & Xiang, Z.{{</span>}} {{<span class="venue">}}IMPACT2024, Hong Kong SAR, China, Oct 12–13, 2024.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}Revolutionizing Hotel CRM: Harnessing the power of Generative AI{{</span>}} {{<span class="byline">}}Ma, J. & *Li, H.*{{</span>}} {{<span class="venue">}}IMPACT2024, Hong Kong SAR, China, Oct 12–13, 2024.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}Uncovering spatiotemporal evolution of tourism competitiveness and its mechanism: Analysis integrating multi-source multimodal big data{{</span>}} {{<span class="byline">}}Zhao, Q., *Li, H.*, & Jin, P.{{</span>}} {{<span class="venue">}}IMPACT2024, Hong Kong SAR, China, Oct 12–13, 2024.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}The Impact of Multisensory Experience with Hotel Images on Sales{{</span>}} {{<span class="byline">}}Sun, H., Xu, H., Sun, S., *Li, H.*, & Wang, S.{{</span>}} {{<span class="venue">}}The 5th International Conference on Culture-oriented Science & Technology, Beijing, China, Aug 25–28, 2024.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}The Isolation Impact of Virtual Reality on Experiences of Generation Z in Museum Context{{</span>}} {{<span class="byline">}}Zhang, Z.\# & *Li, H.*{{</span>}} {{<span class="venue">}}2024 APacCHRIE Conference, Seoul, May 24–26.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}Factors Influencing Macao and Hong Kong Residents’ Travel Decision-Makings: A Case Study of Nuclear Effluent Discharges in Japan{{</span>}} {{<span class="byline">}}Zhang, Z.\#, Yang, Y., Xiang, T., Cao, C., Li, Y., & *Li, H.*{{</span>}} {{<span class="venue">}}2024 APacCHRIE Conference, Seoul, May 24–26.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}Customer experience quality and complexity in smart hotels: Findings from a mixed method approach{{</span>}} {{<span class="byline">}}Qiu, X, Hao, F., & *Li, H.*{{</span>}} {{<span class="venue">}}2024 APacCHRIE Conference, Seoul, May 24–26.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}Sustainable tourism research in China: Review of its evolution and new trends{{</span>}} {{<span class="byline">}}Qiu, X., Hao, F., & *Li, H.*{{</span>}} {{<span class="venue">}}2024 Global ESG Conference, Jeju, Korea, May 27–29.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}Developing and validating a scale for environmental, social, and governance (ESG) issues of Convention and Exhibition (C&E) centers in Hong Kong{{</span>}} {{<span class="byline">}}Lee, J., Tsang, N., Sung, M., Wang, M., Shi, C., & *Li, H.*{{</span>}} {{<span class="venue">}}2024 Global ESG Conference, Jeju, Korea, May 27–29.{{</span>}}
+
+- {{<span class="work-year">}}2024{{</span>}}{{<span class="work-title">}}The Loneliness of Chinese Solo Female Tourists in Generation Z{{</span>}} {{<span class="byline">}}Su, S.\#, Li, S., Tan, L., Yan, J., Gu, C., & *Li, H.*{{</span>}} {{<span class="venue">}}The 20th Asia Pacific Forum for Graduate Students Research in Tourism, Phuket, Thailand, June 12–14.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}Restaurant survival prediction using deep learning: Does the variance of customer-generated online reviews matter?{{</span>}} {{<span class="byline">}}*Li, H.*, Zhou, A., Zheng, K., Li, J., Zhang, J., & Xu, J.{{</span>}} {{<span class="venue">}}IMPACT Conference 2023, Hong Kong, Dec 7–8.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}Time- and Feature-Variating Combination Forecasting of Tourism Demand: An Ensemble Learning-Based Meta-Learner Method{{</span>}} {{<span class="byline">}}Gao, H., *Li, H.*, & Song, H.{{</span>}} {{<span class="venue">}}The 3rd Global Congress of Special Interest Tourism & Hospitality, Macau, Nov 10–12.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}Utilitarian vs. hedonic value: Impact of hotel cover picture content on customers’ willingness to pay{{</span>}} {{<span class="byline">}}Xi, J., *Li, H.*, & Cai, D.{{</span>}} {{<span class="venue">}}The 3rd Global Congress of Special Interest Tourism & Hospitality, Macau, Nov 10–12.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}The role of consumer-generated photos in hotel demand forecasting: an artificial intelligence approach{{</span>}} {{<span class="byline">}}*Li, H.*, Xu, J., Zhang, J., & Zhang, W.\#{{</span>}} {{<span class="venue">}}Asia Pacific Tourism Association Annual Conference 2023, Chiang Mai, Thailand, July 5–7.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}Combination forecasts of tourism demand using search intensity indices data: An ensemble learning based meta learner{{</span>}} {{<span class="byline">}}Gao, H., *Li, H.*, & Song, H.{{</span>}} {{<span class="venue">}}Asia Pacific Tourism Association Annual Conference 2023, Chiang Mai, Thailand, July 5–7.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}What drives consumers to post more visual contents in online reviews? Big data evidence from restaurant reviews{{</span>}} {{<span class="byline">}}Ji, H., *Li, H.*, Zhang, L., Cai, D., & Gao, H.{{</span>}} {{<span class="venue">}}The 28th Annual Graduate Student Research Conference in Hospitality and Tourism, Orange, CA, USA, January 6–7, 2023.{{</span>}}
+
+- {{<span class="work-year">}}2023{{</span>}}{{<span class="work-title">}}Exploring restaurant review manipulation: causes, behaviors, and responses from a tripartite perspective{{</span>}} {{<span class="byline">}}Cai, D., *Li, H.*, Zhang, L., & Xu, X.{{</span>}} {{<span class="venue">}}The 28th Annual Graduate Student Research Conference in Hospitality and Tourism, Orange, CA, USA, January 6–7, 2023.{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}Monitoring and forecasting tourism demand using online search traffic and social media data{{</span>}} {{<span class="byline">}}*Li, H.*, Gao, H., & Song, H.{{</span>}} {{<span class="venue">}}The 5th Global Tourism & Hospitality Conference, Hong Kong SAR, China, June 12–14.{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}Effects of customer-generated visual content{{</span>}} {{<span class="byline">}}Cai, D.\#, Ji, H.\#, Wang, Q.\#, Gao, H.\#, & *Li, H.*{{</span>}} {{<span class="venue">}}The 27th Annual Graduate Student Research Conference in Hospitality and Tourism, virtual conference, University of Houston, USA, January 7–8.{{</span>}} {{<span class="work-notes">}}*Best Paper Award Nominee*{{</span>}}
+
+- {{<span class="work-year">}}2022{{</span>}}{{<span class="work-title">}}Does beauty always prevail? evidence from peer-to-peer sharing accommodation markets{{</span>}} {{<span class="byline">}}Cai, D.\#, Wang, Q.\#, & *Li, H.*{{</span>}} {{<span class="venue">}}The 27th Annual Graduate Student Research Conference in Hospitality and Tourism, virtual conference, University of Houston, USA, January 7–8.{{</span>}}
+
+- {{<span class="work-year">}}2021{{</span>}}{{<span class="work-title">}}Multisensory Marketing on wine tourism: Case Studies of Rioja and Ribera del Duero in Spain{{</span>}} {{<span class="byline">}}Cai, D.\#, *Li, H.*, & Gao, H.\#{{</span>}} {{<span class="venue">}}2021 APacCHRIE Conference, Singapore, June 2–4.{{</span>}}
+
+- {{<span class="work-year">}}2021{{</span>}}{{<span class="work-title">}}How do I like the host’s photo? The effect of visual cue on guests’ perception of hosts and behavioral intention{{</span>}} {{<span class="byline">}}Zhang, X., Meng, F., & *Li, H.*{{</span>}} {{<span class="venue">}}The 26th Annual Graduate Student Research Conference in Hospitality and Tourism, virtual conference, University of Houston, USA, January 7–9.{{</span>}}
+
+- {{<span class="work-year">}}2020{{</span>}}{{<span class="work-title">}}How local’s attitude contributes to tourist’s place attachment and well-being?{{</span>}} {{<span class="byline">}}Zhang, X., Meng, F., & *Li, H.*{{</span>}} {{<span class="venue">}}The 25th Annual Graduate Student Research Conference in Hospitality and Tourism, Las Vegas, USA, January 3–5.{{</span>}}
+
+- {{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}The impact of disconfirmation on consumers’ willingness to post online reviews{{</span>}} {{<span class="byline">}}*Li, H.* & Meng, F.{{</span>}} {{<span class="venue">}}International conference on Tourism and Retail Management 2019, Tianjin, China, October 27–28.{{</span>}}
+
+- {{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}When your experience deviates from others’: Exploring the impact of disconfirmation on consumers’ online review behavior{{</span>}} {{<span class="byline">}}*Li, H.* & Meng, F.{{</span>}} {{<span class="venue">}}2019 APacCHRIE & EuroCHRIE Joint Conference, Hong Kong, May 22–25.{{</span>}}
+
+- {{<span class="work-year">}}2019{{</span>}}{{<span class="work-title">}}An examination of social influence on online reviews – the case of Yelp{{</span>}} {{<span class="byline">}}*Li, H.*, Meng, F., & Jeong, M.{{</span>}} {{<span class="venue">}}International Travel and Tourism Research Association (TTRA) 2019 Annual Conference. Melbourne, Australia, June 25–27, 2019.{{</span>}}
+
+- {{<span class="work-year">}}2018{{</span>}}{{<span class="work-title">}}Managing hotel room demand during crises: The case of developing economies{{</span>}} {{<span class="byline">}}Kubickova. M., *Li, H.*, & Kirimhan, D.{{</span>}} {{<span class="venue">}}EuroCHRIE 2018 Conference, Dublin, Ireland, November 7–9.{{</span>}} {{<span class="work-notes">}}*One of the three nominees for the Institut Paul Bocuse Research Award*{{</span>}}
+
+- {{<span class="work-year">}}2018{{</span>}}{{<span class="work-title">}}Making restaurant reviews useful and/or enjoyable? The impacts of temporal, explanatory, and sensory Cues{{</span>}} {{<span class="byline">}}Meng, F., *Li, H.*, Wang, C., & Zhang, Z.{{</span>}} {{<span class="venue">}}International conference on Tourism and Retail Management 2018, Macao, China, December 3–4.{{</span>}}
+
+- {{<span class="work-year">}}2018{{</span>}}{{<span class="work-title">}}How review emotional content influences consumer response toward online reviews: Roles of review length and reviewer expertise{{</span>}} {{<span class="byline">}}Liu, H. & *Li, H.*{{</span>}} {{<span class="venue">}}16th APacCHRIE Conference, Guangzhou, China, May 31–June 2.{{</span>}}
+
+- {{<span class="work-year">}}2018{{</span>}}{{<span class="work-title">}}To follow others or be yourself? Effect of temporal distance in online reviews{{</span>}} {{<span class="byline">}}*Li, H.*, Meng, F., Zhang, Z., & Zhang, Z.{{</span>}} {{<span class="venue">}}The 23rd Annual Graduate Student Research Conference in Hospitality and Tourism, Fort Worth, Texas, USA, January 3–5.{{</span>}}
+
+- {{<span class="work-year">}}2018{{</span>}}{{<span class="work-title">}}Exploring the impact of “disconfirmation” on customer willingness to post online reviews{{</span>}} {{<span class="byline">}}*Li, H.* & Meng, F.{{</span>}} {{<span class="venue">}}The 23rd Annual Graduate Student Research Conference in Hospitality and Tourism, Fort Worth, Texas, USA, January 3–5.{{</span>}}
+
+- {{<span class="work-year">}}2017{{</span>}}{{<span class="work-title">}}Gender difference in advance online restaurant booking behavior: A big data approach{{</span>}} {{<span class="byline">}}*Li, H.*, Zhang, Z., Meng, F., & Li, S.N.{{</span>}} {{<span class="venue">}}The 22nd Annual Graduate Student Research Conference in Hospitality and Tourism, Houston, Texas, USA, January 5–7.{{</span>}}
+
+- {{<span class="work-year">}}2016{{</span>}}{{<span class="work-title">}}How review sentiment and readability affect online peer evaluation votes? – An examination combining reviewer’s social identity and social network{{</span>}} {{<span class="byline">}}*Li, H.*, Zhang, Z., Janakiraman, R., & Meng, F.{{</span>}} {{<span class="venue">}}International Travel and Tourism Research Association (TTRA) Annual Conference. Vail, Colorado, USA, Jun 14–16.{{</span>}} {{<span class="work-notes">}}*Top 3 Finalist/nominee for the Best Paper Award*{{</span>}}
+
+- {{<span class="work-year">}}2016{{</span>}}{{<span class="work-title">}}Destination branding incongruity from stakeholder perspective: Theoretical framework and empirical evidence{{</span>}} {{<span class="byline">}}*Li, H.*, Meng, F., Hudson, S., & Cárdenas D.A.{{</span>}} {{<span class="venue">}}International TTRA Annual Conference. Vail, Colorado, USA, Jun 14–16, 2016.{{</span>}}
+
+- {{<span class="work-year">}}2016{{</span>}}{{<span class="work-title">}}The economic impact of film tourism: The case of the Lord of the Rings and Hobbit{{</span>}} {{<span class="byline">}}Li, S.N., *Li, H.*, Song, H., Lundberg, C., & Shen, S.{{</span>}} {{<span class="venue">}}International TTRA Annual Conference. Vail, Colorado, USA, Jun 14–16.{{</span>}}
+
+- {{<span class="work-year">}}2016{{</span>}}{{<span class="work-title">}}Impact of perceived authenticity: A case study of an independent Italian restaurant{{</span>}} {{<span class="byline">}}Liu, H., *Li, H.*, & Dipietro, R.B.{{</span>}} {{<span class="venue">}}The 21st Annual Graduate Student Research Conference in Hospitality and Tourism, Philadelphia, USA, January.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}Economic development and regional inequality in China: What role does tourism play?{{</span>}} {{<span class="byline">}}*Li, H.*, Chen, J, & Li, G.{{</span>}} {{<span class="venue">}}3rd World Research Summit for Tourism and Hospitality and 1st USA-China Tourism Research Summit, Florida, USA, December 15–19.{{</span>}} {{<span class="work-notes">}}*Best Paper Award*{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}Modeling precursors of impulsive tourist shopping behavior: evidence from long-haul Chinese outbound tourists{{</span>}} {{<span class="byline">}}Meng, F., Zhang P., & *Li, H.*{{</span>}} {{<span class="venue">}}3rd World Research Summit for Tourism and Hospitality and 1st USA-China Tourism Research Summit, Florida, USA, December 15–19.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}The spatial spillover effect of tourist attractions{{</span>}} {{<span class="byline">}}Zhou, B., Yang, B., & *Li, H.*{{</span>}} {{<span class="venue">}}The 5th International Conference on Tourism and Hospitality between China–Spain. Tianjin, China, September 3–6.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}How does tourism development contribute to regional income inequality? A case of China{{</span>}} {{<span class="byline">}}*Li, H.*, Chen, J, & Li, G.{{</span>}} {{<span class="venue">}}The 5th Conference of the International Association for Tourism Economics, Hong Kong, June 30–July 2.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}Assessment index of international tourism hub and its application{{</span>}} {{<span class="byline">}}Zou, T., Ren, Y., *Li, H.*, Meng, F., & Zhang, P.{{</span>}} {{<span class="venue">}}The 5th Conference of the International Association for Tourism Economics, Hong Kong, June 30–July 2.{{</span>}}
+
+- {{<span class="work-year">}}2015{{</span>}}{{<span class="work-title">}}Effect of home climate on tourism demand at city-level destinations{{</span>}} {{<span class="byline">}}*Li, H.*, Song, H., & Meng, F.{{</span>}} {{<span class="venue">}}The 20th Annual Graduate Student Research Conference in Hospitality and Tourism, Florida, USA, January 8–11.{{</span>}}
+
+== {{<span id="books">}}Books{{</span>}}
+
+- {{<span class="work-year">}}2027{{</span>}}{{<span class="work-title">}}Tourism and Hospitality Transformed: Navigating with AI and Big Data{{</span>}} {{<span class="venue">}}Forthcoming in 2027.{{</span>}}
+
+== {{<span id="manuscripts">}}Manuscripts under Revision or in Progress{{</span>}}
+
+- {{<span class="work-title">}}[https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5052972 Does "green" color your judgement? The effect of online sustainability labeling on hotel ratings on digital platforms]{{</span>}} {{<span class="byline">}}Ji, H., *Li, H.\**, & Qiu, L. (Under major revision).{{</span>}} {{<span class="venue">}}Information Systems Research. Corresponding author. *UTD24 Top Business Journal*.{{</span>}}
+
+- {{<span class="work-title">}}Cross-Role Experience and Property Performance{{</span>}} {{<span class="byline">}}Du, Z., *Li, H.\**, Sun, S., Qiu, L. (Under major revision).{{</span>}} {{<span class="venue">}}Information Systems Research. Corresponding author. *UTD24 Top Business Journal*.{{</span>}}
+
+- {{<span class="work-title">}}[https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5001385 When words meet images: Enhancing online review sentiment prediction and interpretation using cross-modal interactive learning network]{{</span>}} {{<span class="byline">}}*Li, H.*†, Mu, J†, Xu, J., Mei, X., & Qiu, L. (Under major revision).{{</span>}} {{<span class="venue">}}Journal of Management Information Systems. *FT50 Top Business Journal*.{{</span>}}
+
+- {{<span class="work-title">}}Predicting Restaurant Survival under Operational Opacity: A Dynamic Graph Neural Network Framework Grounded by Network Embeddedness Theory{{</span>}} {{<span class="byline">}}Zang, Y., *Li, H.\**, Yu, X., Qiu, L. (Reject & resubmit).{{</span>}} {{<span class="venue">}}Production and Operations Management. Corresponding author. *UTD24 Top Business Journal*.{{</span>}}
+
+- {{<span class="work-title">}}The Unexpected Guardian: Generative AI’s Role in Curbing Review Manipulation on Digital Platforms{{</span>}} {{<span class="byline">}}Jin, Y., *Li, H.\**, Qiu, L. (Under review).{{</span>}} {{<span class="venue">}}Production and Operations Management. Corresponding author.{{</span>}}
+
+- {{<span class="work-title">}}Hotel Pictorial Strategies in Response to the Home Sharing Disruption: A Quasi-Experimental Design{{</span>}} {{<span class="byline">}}Ji, H., *Li, H.\**, & Qiu, L. (In progress).{{</span>}} {{<span class="venue">}}Working paper.{{</span>}}
+
+- {{<span class="work-title">}}Disen-Surv: Unveiling Social-Spatial Interdependencies through Physical–Digital Cross-Network Disentanglement for Restaurant Survival Prediction{{</span>}} {{<span class="byline">}}Zang, Y., *Li, H.\**, Yu, X., Qiu, L. (In progress).{{</span>}} {{<span class="venue">}}Working paper.{{</span>}}
+
+- {{<span class="work-title">}}Product Diversification Effect on Digital Platforms{{</span>}} {{<span class="byline">}}Du, Z., *Li, H.\**, Sun, S., Qiu, L. (In progress).{{</span>}} {{<span class="venue">}}Working paper.{{</span>}}
+
+~~~
+{}{raw}
+</div>
+~~~

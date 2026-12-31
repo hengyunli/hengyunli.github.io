@@ -1,9 +1,16 @@
 # jemdoc: menu{MENU}{awards.html}
 # jemdoc: nofooter
-= Hengyun Neil Li - Awards
+# jemdoc: title{Hengyun Neil Li - Awards}
+= {{<span class="site-name">}}Hengyun Neil Li{{</span>}} Awards
+[\#year-2026 2026–2024] [\#year-2023 2023–2020] [\#year-2019 2019–2015] [\#year-2013 Earlier]
 
 
-== 2026
+~~~
+{}{raw}
+<div class="award-list">
+~~~
+
+== {{<span id="year-2026">}}2026{{</span>}}
 
 - World’s Top 2% Most-Cited Scientists 2026
 
@@ -14,11 +21,11 @@
 - Top 100 Best Business and Management Scientists 2026 in China, Research.com
 
 
-== 2025
+== {{<span id="year-2025">}}2025{{</span>}}
 
 - World’s Top 2% Most-Cited Scientists 2025
 
-- Top 50 most influential/productive tourism management scholar in the Greater China, Tourism Tribute 旅游学刊
+- Top 50 most influential and productive tourism management scholars in Greater China, Tourism Tribune 旅游学刊
 
 - Nominee for the President’s Awards for Early Career Researcher, PolyU
 
@@ -26,9 +33,9 @@
 
 - SHTM Research Excellence Award (Early Career Researcher), Faculty/School Award-Research and Scholarly Activities, PolyU
 
-== 2024
+== {{<span id="year-2024">}}2024{{</span>}}
 
-- 5 Years Long Service Award, PolyU
+- 5-Year Long Service Award, PolyU
 
 - Outstanding Paper Award of the 16th Annual Conference on Decision Sciences 第十六届中国决策科学学术年会会议优秀论文奖
 
@@ -36,36 +43,36 @@
 
 - World’s Top 2% Most-Cited Scientists 2024
 
-== 2023
+== {{<span id="year-2023">}}2023{{</span>}}
 
 - THE Awards Asia 2023 in the category of "International Strategy of the Year”, The Tripartite Master of Science in Global Hospitality Business programme, Member.
 
-== 2022
+== {{<span id="year-2022">}}2022{{</span>}}
 
 - Nominee for the President’s Awards in Research and Scholarly Activities, PolyU
 
-- Best Research Paper Award Nominee, The 27th Annual Graduate Student Research Conference in Hospitality and Tourism, Huston, USA
+- Best Research Paper Award Nominee, The 27th Annual Graduate Student Research Conference in Hospitality and Tourism, virtual conference hosted by the University of Houston, USA
 
-== 2021
+== {{<span id="year-2021">}}2021{{</span>}}
 
 - SHTM Research Excellence Award, PolyU
 
 - Outstanding Young Researcher (Individual), Faculty/School Award-Research and Scholarly Activities, PolyU
 
-== 2020
+== {{<span id="year-2020">}}2020{{</span>}}
 
 - “Letter of Appreciation” from the PolyU President for the Outstanding Performance in the Appraisal cycle of 2019/2020
 
-== 2019
+== {{<span id="year-2019">}}2019{{</span>}}
 
 - Teaching Excellence Award Nominee, School of Hotel and Tourism Management, The Hong Kong Polytechnic University
 
-== 2018
+== {{<span id="year-2018">}}2018{{</span>}}
 
-- Institut Paul Boscuse Research Award Nominee (Top 3 Finalist), The 36th Annual Conference of EuroCHRIE
+- Institut Paul Bocuse Research Award Nominee (Top 3 Finalist), The 36th Annual Conference of EuroCHRIE
 
 
-== 2017
+== {{<span id="year-2017">}}2017{{</span>}}
 
 - Chinese Government Award for Outstanding Students Abroad, The Ministry of Education of the People’s Republic of China
 
@@ -74,17 +81,17 @@
 - Breakthrough Graduate Scholar, Vice President Office of Research, University of South Carolina
 
 
-== 2016
+== {{<span id="year-2016">}}2016{{</span>}}
 
 - Top 3 Finalist for the Best Paper Award, The 47th Annual Conference of International Travel and Tourism Research Association (TTRA)
 - George Rogers Scholarship and Charles Walker Endowment, College of Hospitality, Retail and Sport Management, University of South Carolina
 
-== 2015
+== {{<span id="year-2015">}}2015{{</span>}}
 
 - Best Paper Award, The 3rd World Research Summit for Tourism and Hospitality
 - Preparing Future Faculty (PFF) Award Recipient, University of South Carolina
 
-== 2013
+== {{<span id="year-2013">}}2013{{</span>}}
 
 - Best Master Thesis Award, Liaoning Province, China
 
@@ -92,22 +99,27 @@
 
 - Outstanding College Graduate, Liaoning Province, China
 
-== 2012
+== {{<span id="year-2012">}}2012{{</span>}}
 
 - National Scholarship (Post-graduate), China
 
 - Excellent College Student, Liaoning Province, China
 
-== 2010
+== {{<span id="year-2010">}}2010{{</span>}}
 
 - TOP 150 Outstanding College Graduates, DUFE
 
-== 2008
+== {{<span id="year-2008">}}2008{{</span>}}
 - China Aerospace Scholarship, China
 - National Scholarship (Undergraduate), China
 
-== 2007
+== {{<span id="year-2007">}}2007{{</span>}}
 
 - 2007, Government Scholarship (Undergraduate), Liaoning Province, China
 
 - 15+ Other Awards on Various Academic, Research, and Extra-Curricular Activities in Undergraduate and Post-graduate
+
+~~~
+{}{raw}
+</div>
+~~~

@@ -1,98 +1,89 @@
 # jemdoc: menu{MENU}{members.html}
 # jemdoc: nofooter
-= Hengyun Neil Li - Members
-
-
-
-== Postdoctoral Fellow
-
-
-
-
-== PhD\/RA\/MPhil\/MSc students   under Chief supervision
-
-
-
-- [https://www.linkedin.com/in/todd-seo/ Ilsoo SEO] \n
-  Dual PhD degree student with University of Surrey (Fall’2024), PolyU Chief supervisor
-
-
-
-
-
-
-
-
-
-== PhD\/DHTM\/MPhil\/MSc  under co-supervision
-
-
-- [. Lujia JIN] \n
-  PhD student (Fall’2025), Co-supervisor
-
-
-
-- [. Ziwei YU] \n
-  PhD student (Fall’2024), Co-supervisor \n
-
-
-- [https://www.linkedin.com/in/jiaqi-yang-7b8813326/ Jiaqi YANG] \n
-  PhD student (Fall’2024), PolyU Co-supervisor
-
-- [https://www.linkedin.com/in/jiaqian-morris-yu-717894172/ Jiaqian YU] \n
-  MPhil in Computer Science (Fall’2024), Co-supervisor \n
-
-
-
-
-
-
-
-==  Alumni
-
-
-- [. Qian WANG] \n
-RA (2021-2022), Chief supervisor \n
--- From School of Business, Northeast Normal University \n
--- Next: Tippie College of Business, The University of Iowa
-
-
-- [. Lingyan ZHANG] \n
-RA (2021-2022), Chief supervisor \n
--- From School of Business, National University of Singapore (NUS), \n
--- Next: Business School, The Chinese University of Hong Kong
-
-
-- [https://www.linkedin.com/in/minyu-zhang-a1036014a/ Minyu ZHANG] \n
-RA (01.2024-10.2024), Chief supervisor \n
- -- From University of Waterloo
-
-
-- [. Chenxi LIU]  \n
-  MSc student (Hong Kong) (Fall’2024), Chief supervisor \n
-Next: Industry
-
-
-- [. Pei JING]  \n
-  MSc student (Hong Kong) (Fall’2024), Chief supervisor \n
-   Next: Industry (LvYue Group)
-
-
-- [. Rui GUO] \n
-  MSc student (Hong Kong) (Fall’2020), Chief supervisor \n
- -- Best MSc Dissertation Award
-
-
-== [./openings.html *Openings*]
+# jemdoc: title{Hengyun Neil Li - Members}
+= {{<span class="site-name">}}Hengyun Neil Li{{</span>}} Members
+[\#postdocs Postdocs] [\#supervision Students] [\#joint Joint PhDs] [\#co-supervision Co-supervision] [\#alumni Alumni]
 
 ~~~
+{}{raw}
+<div class="members">
 
->>> Our research group are actively recruiting self-motivated *Postdoc, Ph.D. students, [https://www.polyu.edu.hk/comp/study/research-postgraduate-programme/joint-phd/ Dual PhD degree students], MPhil/Msc, and Research Assistants*, etc.
-Visiting scholars, interns, and self-funded students are also welcome.
-Send me an email if you are interested (Year-round Recruitment).
-\[[./openings.html *Please click here for position details.*]\]
+<h2 id="postdocs">Postdoctoral Fellow</h2>
 
+<ul class="people single">
+  <li><a href="https://ibc.qdu.edu.cn/glkx/info/1048/1473.htm"><img src="images/Xiaohong.jpg" alt="Portrait of Xiaohong Pan" loading="lazy" /><b>Dr. Xiaohong PAN</b></a><p>Postdoc, Fall 2024<br />From: FZU<br />Hong Kong Scholars Program</p></li>
+</ul>
+
+<h2 id="supervision">PhD Students and Research Assistants</h2>
+<p class="author-key">Chief supervision</p>
+
+<ul class="people">
+  <li><a href="https://www.linkedin.com/in/ying-jin-aria/"><img src="images/Ying.jpg" alt="Portrait of Ying JIN" loading="lazy" /><b>Ying (Aria) JIN</b></a><p>PhD, Fall 2023<br />From: FDU &amp; SASS</p></li>
+  <li><a href="https://www.linkedin.com/in/kevin-zheng-16a4921b9/"><img src="images/Kevin.jpg" alt="Portrait of Kevin Zheng" loading="lazy" /><b>Xiang (Kevin) ZHENG</b></a><p>PhD, Fall 2024<br />From: UoE</p></li>
+  <li><a href="https://zyl199710.github.io/"><img src="images/Yilong.jpg" alt="Portrait of Yilong Zang" loading="lazy" /><b>Yilong ZANG</b></a><p>PhD, Summer 2025<br />From: WHU</p></li>
+  <li><a href="https://www.linkedin.com/in/qianwen-yin-169625393/"><img src="images/Qianwen.jpg" alt="Portrait of Qianwen Yin" loading="lazy" /><b>Qianwen YIN</b></a><p>PhD, Fall 2026<br />From: NKU</p></li>
+  <li><img src="images/Jun.jpg" alt="Portrait of Jun Li" loading="lazy" /><b>Jun LI</b><p>RA, Fall 2025<br />From: DUFE</p></li>
+  <li><a href="https://www.linkedin.com/in/baixin-li-5b6081311/"><img src="images/Baixin.jpg" alt="Portrait of Baixin Li" loading="lazy" /><b>Baixin LI</b></a><p>RA, Spring 2026<br />From: HKU</p></li>
+  <li><a href="https://www.linkedin.com/in/yinghui-liu-1ab13938a"><img src="images/Yinghui.jpg" alt="Portrait of Yinghui Liu" loading="lazy" /><b>Dr. Yinghui LIU</b></a><p>RA, Fall 2026<br />From: ZJUT</p></li>
+</ul>
+
+<h2 id="joint">Joint PhD Students</h2>
+
+<ul class="people">
+  <li><a href="https://www.linkedin.com/in/zongjuan-joanne-du-587677326/"><img src="images/Zongjuan.jpg" alt="Portrait of Zongjuan Du" loading="lazy" /><b>Zongjuan DU</b></a><p>Dual PhD with XJTU, Fall 2024</p></li>
+  <li><a href="https://www.surrey.ac.uk/people/todd-ilsoo-seo"><img src="images/Todd.jpg" alt="Portrait of Todd SEO" loading="lazy" /><b>Todd (Ilsoo) SEO</b></a><p>Dual PhD with USurrey, Spring 2024</p></li>
+  <li><a href="https://www.linkedin.com/in/sike-hu-a03857313/"><img src="images/Sike.jpg" alt="Portrait of Sike Hu" loading="lazy" /><b>Sike HU</b></a><p>Dual PhD with SCU, Fall 2025</p></li>
+  <li><a href="https://www.linkedin.com/in/%E8%AF%97%E7%90%A6-%E5%88%98-amalfie647/"><img src="images/Shiqi.jpg" alt="Portrait of Shiqi Liu" loading="lazy" /><b>Shiqi LIU</b></a><p>Dual PhD with SYSU, Fall 2025</p></li>
+  <li><a href="https://www.linkedin.com/in/春旭-郑-027a3439b"><img src="images/Chunxu.jpg" alt="Portrait of Chunxu Zheng" loading="lazy" /><b>Chunxu ZHENG</b></a><p>Co-supervised PhD with XJTU, Fall 2026</p></li>
+  <li><a href="https://www.linkedin.com/in/%E9%9D%96%E5%8D%9A-%E5%A5%9A-2a45a9252/"><img src="images/James.jpg" alt="Portrait of James XI" loading="lazy" /><b>Jingbo (James) XI</b></a><p>Co-supervised PhD with Griffith University, Fall 2025<br />From: PolyU SHTM</p></li>
+</ul>
+
+<h2 id="co-supervision">Co-supervised Students</h2>
+
+<ul class="member-list">
+  <li><p><b>Lujia JIN</b><br />PhD student (Spring 2025), PolyU Co-supervisor</p> </li>
+  <li><p><b><a href="https://www.linkedin.com/in/jiaqi-yang-7b8813326/">Jiaqi YANG</a></b><br />PhD student (Fall 2024), PolyU Co-supervisor</p> </li>
+  <li><p><b>Wei XU</b><br />PhD student (Fall 2025), PolyU Co-supervisor</p> </li>
+  <li><p><b>Siwei ZHANG</b><br />PhD student in Computer Science (Fall 2025), PolyU Co-supervisor</p> </li>
+  <li><p><b>Lan HU</b><br />PhD student (Fall 2025), PolyU Co-supervisor</p> </li>
+
+  <li><p><b>Jiaqian YU</b><br />MPhil in Computer Science (Fall 2024), Co-supervisor</p> </li>
+</ul>
+
+<h2 id="alumni">Alumni</h2>
+
+<h3>Postdoctoral Fellows and PhD Graduates</h3>
+
+<ul class="people">
+  <li><a href="https://dsai.dufe.edu.cn/content_71197.html"><img src="images/Jie.jpg" alt="Portrait of Jie Mu" loading="lazy" /><b>Dr. Jie MU</b></a><p>Postdoc, Summer 2024–Summer 2026<br />From: DLUT</p></li>
+  <li><a href="https://scc.uic.edu.cn/en/faculty/faculty.htm#/dantingcai/en"><img src="images/Danting.jpg" alt="Portrait of Danting Cai" loading="lazy" /><b>Dr. Danting CAI</b></a><p>PhD, Fall 2020–Fall 2024<br />From: PolyU &amp; XMU<br />Next: AP, BNU-HKBU</p></li>
+  <li><a href="https://www.hkmu.edu.hk/ba/keystaff/staff-profile/?email=hgao&amp;unit=BA&amp;po=N"><img src="images/Huicai.png" alt="Portrait of Huicai Gao" loading="lazy" /><b>Dr. Huicai GAO</b></a><p>PhD, Spring 2021–Fall 2024<br />From: PKU<br />Next: AP, HKMU</p></li>
+  <li><a href="https://www.linkedin.com/in/levon-haipeng-ji/"><img src="images/Haipeng.jpg" alt="Portrait of Haipeng Ji" loading="lazy" /><b>Dr. Haipeng JI</b></a><p>PhD, Spring 2022–Fall 2025<br />From: XMU<br />Next: AP, XMU</p></li>
+</ul>
+
+<h3>Research Assistants</h3>
+
+<ul class="member-list">
+  <li><p><b>Qian WANG</b><br />RA, 2021–2022</p> <ul> <li><p>From School of Business, Northeast Normal University</p> </li> <li><p>Next: Tippie College of Business, The University of Iowa</p> </li> </ul> </li>
+  <li><p><b>Lingyan ZHANG</b><br />RA, 2021–2022</p> <ul> <li><p>From School of Business, National University of Singapore (NUS)</p> </li> <li><p>Next: School of Business, The Chinese University of Hong Kong</p> </li> </ul> </li>
+  <li><p><b><a href="https://www.linkedin.com/in/minyu-zhang-a1036014a/">Minyu ZHANG</a></b><br />RA, Jan 2024–Oct 2024</p> <ul> <li><p>From University of Waterloo</p> </li> </ul> </li>
+  <li><p><b>Wei ZHANG</b><br />RA, Fall 2024–Summer 2025</p> <ul> <li><p>From: DUFE</p> </li> <li><p>Next: PhD, DUFE</p> </li> </ul> </li>
+  <li><p><b><a href="https://scholar.google.com/citations?user=-TzS9zoAAAAJ&amp;hl=zh-CN&amp;oi=ao">Haoqiang SUN</a></b><br />RA, Fall 2025–Spring 2026</p> <ul> <li><p>From: XJTU</p> </li> </ul> </li>
+  <li><p><b>Mingxin JIANG</b><br />RA, Spring 2026–Summer 2026</p> <ul> <li><p>From: DUFE</p> </li> <li><p>Next: PhD, DUFE</p> </li> </ul> </li>
+  <li><p><b><a href="https://www.linkedin.com/in/junxin-hu-038624327/">Junxin HU</a></b><br />RA, Spring 2026–Summer 2026</p> <ul> <li><p>From: NYU</p> </li> </ul> </li>
+</ul>
+
+<h3>MSc Graduates</h3>
+
+<ul class="member-list">
+  <li><p><b>Chenxi LIU</b><br />MSc student (Hong Kong) (Fall 2024), Chief supervisor</p> <ul> <li><p>Next: Industry</p> </li> </ul> </li>
+  <li><p><b>Pei JING</b><br />MSc student (Hong Kong) (Fall 2024), Chief supervisor</p> <ul> <li><p>Next: Industry (LvYue Group)</p> </li> </ul> </li>
+  <li><p><b>Rui GUO</b><br />MSc student (Hong Kong) (Fall 2020), Chief supervisor</p> <ul> <li><p>Best MSc Dissertation Award</p> </li> </ul> </li>
+</ul>
+
+<h2 id="openings">Openings</h2>
+
+<p>We welcome enquiries from prospective postdoctoral fellows, PhD students, <a href="https://www.polyu.edu.hk/comp/study/research-postgraduate-programme/joint-phd/">dual PhD students</a>, MPhil and MSc students, research assistants, visiting scholars, interns and self-funded students. <a href="./openings.html">View openings and application details</a>.</p>
+
+</div>
 ~~~
-
-
-

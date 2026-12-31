@@ -1,22 +1,36 @@
 # jemdoc: menu{MENU}{qualifications.html}
 # jemdoc: nofooter
-= Hengyun Neil Li - Qualifications
+# jemdoc: title{Hengyun Neil Li - Qualifications}
+= {{<span class="site-name">}}Hengyun Neil Li{{</span>}} Qualifications
+[\#positions Appointments] [\#education Education]
 
 
-== Academic Positions
+~~~
+{}{raw}
+<div class="career">
+~~~
 
-- 2023\/08 - present, Associate Professor with Tenure
-- 2018\/08 - 2023\/06, Assistant Professor
+== {{<span id="positions">}}Academic Appointments{{</span>}}
+
+School of Hotel and Tourism Management, The Hong Kong Polytechnic University
+
+- {{<span class="career-date">}}Aug 2023–present{{</span>}} *Associate Professor with Tenure*
+- {{<span class="career-date">}}Aug 2018–Jun 2023{{</span>}} *Assistant Professor*
 
 
-== Academic Qualifications
+== {{<span id="education">}}Education{{</span>}}
 
-- 2014 - 2018, PhD, University of South Carolina, USA \n
+- {{<span class="career-date">}}2014–2018{{</span>}} *PhD*, University of South Carolina, USA
 -- Chinese Government Award for Outstanding Students Abroad
 
-- 2010 - 2013 MSc, Dongbei University of Finance and Economics, China \n
+- {{<span class="career-date">}}2010–2013{{</span>}} *MSc*, Dongbei University of Finance and Economics, China
 -- National Scholarship (Top 1\%)
 
-- 2006 - 2010, BA, Dongbei University of Finance and Economics, China \n
+- {{<span class="career-date">}}2006–2010{{</span>}} *BA*, Dongbei University of Finance and Economics, China
 -- National Scholarship (Top 1%) \n
 -- Government Scholarship (Top 1\%)
+
+~~~
+{}{raw}
+</div>
+~~~

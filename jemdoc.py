@@ -133,10 +133,12 @@ def standardconf():
   a = """[firstbit]
   <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
     "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-  <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+  <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
   <head>
   <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
   <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="site.js" type="text/javascript" defer="defer"></script>
   
   [defaultcss]
   <link rel="stylesheet" href="jemdoc.css" type="text/css" />
@@ -200,7 +202,7 @@ def standardconf():
   <script src="|.js" type="text/javascript"></script>
   
   [currentmenuitem]
-    <div class="menu-item"><a href="|1" class="current">|2</a></div>
+    <div class="menu-item"><a href="|1" class="current" aria-current="page">|2</a></div>
   
   [nomenu]
   <div id="layout-content">

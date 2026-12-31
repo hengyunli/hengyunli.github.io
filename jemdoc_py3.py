@@ -133,13 +133,16 @@ def standardconf():
   a = """[firstbit]
   <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
     "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-  <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+  <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
   <head>
   <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
   <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="site.js" type="text/javascript" defer="defer"></script>
   
   [defaultcss]
   <link rel="stylesheet" href="jemdoc.css" type="text/css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
   
   [windowtitle]
   # used in header for window title.
@@ -199,7 +202,7 @@ def standardconf():
   <script src="|.js" type="text/javascript"></script>
   
   [currentmenuitem]
-  <div class="menu-item"><a href="|1" class="current">|2</a></div>
+  <div class="menu-item"><a href="|1" class="current" aria-current="page">|2</a></div>
   
   [nomenu]
   <div id="layout-content">
@@ -332,10 +335,10 @@ def insertmenuitems(f, mname, current, prefix):
       # Don't use prefix if we have an absolute link.
       if '://' not in r.group(2):
         link = prefix + allreplace(link)
+      else:
+        link = allreplace(link)
 
-      # replace spaces with nbsps.
-      # do do this, even though css would make it work - ie ignores.
-      # only replace spaces that aren't in {{ blocks.
+      # Allow menu labels to wrap at small widths.
       in_quote = False
       menuitem = ""
       for group in re.split(r'({{|}})', r.group(1)):
@@ -350,7 +353,17 @@ def insertmenuitems(f, mname, current, prefix):
             in_quote = True
             next
           else:
-            menuitem += br(re.sub(r'(?<!\\n) +', '~', group), f)
+            menuitem += br(group, f)
+
+      # Add Font Awesome icons for external profile links.
+      if 'polyu.edu.hk/shtm/people/academic-staff/neil-li' in link:
+        menuitem += ' <i class="fas fa-university polyu-icon"></i>'
+      elif 'scholar.google.com.hk/citations' in link:
+        menuitem += ' <i class="fas fa-graduation-cap scholar-icon"></i>'
+      elif 'linkedin.com/in/neil-hengyun-li' in link:
+        menuitem += ' <i class="fab fa-linkedin linkedin-icon"></i>'
+      elif 'orcid.org/0000-0002-2369-1567' in link:
+        menuitem += ' <i class="fab fa-orcid orcid-icon"></i>'
 
       if link[-len(current):] == current:
         hb(f.outf, f.conf['currentmenuitem'], link, menuitem)
@@ -381,7 +394,8 @@ def hb(f, tag, content1, content2=None):
 def pc(f, ditchcomments=True):
   """Peeks at next character in the file."""
   # Should only be used to look at the first character of a new line.
-  c = f.inf.read(1).decode(encoding='utf-8')
+  # Peek for ASCII control characters only. nl() decodes the full UTF-8 line.
+  c = f.inf.read(1).decode('ascii', errors='replace')
   if c: # only undo forward movement if we're not at the end.
     if ditchcomments and c == '#':
       l = nl(f)

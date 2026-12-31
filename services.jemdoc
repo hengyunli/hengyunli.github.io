@@ -1,33 +1,31 @@
 # jemdoc: menu{MENU}{services.html}
 # jemdoc: nofooter
-= Hengyun Neil Li - Services
+# jemdoc: title{Hengyun Neil Li - Services}
+= {{<span class="site-name">}}Hengyun Neil Li{{</span>}} Services
+[\#editor Editor] [\#boards Editorial boards] [\#guest Guest editor] [\#conference Conference] [\#peer-review Peer review] [\#grant-review Grants]
 
+~~~
+{}{raw}
+<div class="service-list">
+~~~
 
-
-== Reviewer
-
-- Journals: ACM Transactions on Information Systems (TOIS), IEEE Transactions on Knowledge and Data Engineering (TKDE), IEEE Transactions on Industrial Informatics (TII), International Journal of Human-Computer Interaction (IJHCI)
-
-- Conferences: ICIS (2025), WWW (2026)
-
-
-== Associate Editor
+== {{<span id="editor">}}Associate Editor{{</span>}}
 
 - Tourism Analysis (ABDC A; ABS 2)
 
 - Journal of Smart Tourism
 
-== Journal Editorial Boards
+== {{<span id="boards">}}Journal Editorial Boards{{</span>}}
 
 - Tourism Management (ABS 4)
 - Annals of Tourism Research (ABS 4)
 - Journal of Travel Research (ABS 4)
-- Journal of Sustainable Tourism (ABS 3)(2022.02 – 2025.01)
+- Journal of Sustainable Tourism (ABS 3), Feb 2022–Jan 2025
 - Journal of Hospitality and Tourism Research (ABS 2)
 - Tourism Economics (ABS 2)
 - Tourism Analysis (ABS 2)
 
-== Guest Editor
+== {{<span id="guest">}}Guest Editor{{</span>}}
 
 -  Special Issue on “Registered Reports in Hospitality and Tourism Research”. \n
 Journal of Hospitality & Tourism Research (JHTR, SHTM A* Journal)
@@ -35,14 +33,27 @@ Journal of Hospitality & Tourism Research (JHTR, SHTM A* Journal)
 - Special Issue on “Exploring Generative AI: New Frontiers in China’s Tourism Industry”. \n
 Journal of China Tourism Research (JCTR, SHTM B Journal)
 
-== Conference Academic Committee Chair
+== {{<span id="conference">}}Conference Academic Committee Chair{{</span>}}
 
 - The 2026 World Conference on Smart Tourism (WCST)
 
-== Reviewer for Grants
+== {{<span id="peer-review">}}Peer Review{{</span>}}
+
+- *Journals* \n
+ACM Transactions on Information Systems (TOIS), IEEE Transactions on Knowledge and Data Engineering (TKDE), IEEE Transactions on Industrial Informatics (TII), International Journal of Human-Computer Interaction (IJHCI)
+
+- *Conferences* \n
+ICIS (2025), WWW (2026)
+
+== {{<span id="grant-review">}}Grant Review{{</span>}}
 
 - National Natural Science Foundation of China (NSFC)
 
 - Hong Kong Research Grants Council (RGC)
 
 - University of Macau Multi-Year Large Research Grant
+
+~~~
+{}{raw}
+</div>
+~~~

@@ -1,133 +1,80 @@
 # jemdoc: menu{MENU}{fundings.html}
 # jemdoc: nofooter
-= Hengyun Neil Li - Fundings
+# jemdoc: title{Hengyun Neil Li - Research Funding}
+= {{<span class="site-name">}}Hengyun Neil Li{{</span>}} Research Funding
+[\#current Recent] [\#completed Completed]
 
-== Current Fundings
+~~~
+{}{raw}
+<div class="funding">
+~~~
 
-- “Pathways from ‘doing good’ to doing well’: How hotel sustainability certifications influence the customer journey”. \n
-*Hong Kong Research Grant Council (RGC), General Research Fund (GRF)*, 2027\/01-2028\/12. \n
-Role: PI.
+== {{<span id="current">}}Recent and Upcoming Projects{{</span>}}
 
+- {{<span class="project-date">}}Jan 2027 – Dec 2028{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Pathways from ‘doing good’ to ‘doing well’: How hotel sustainability certifications influence the customer journey*{{</span>}} {{<span class="project-agency">}}Hong Kong Research Grants Council (RGC), General Research Fund (GRF){{</span>}}
 
-- “Inferring Tourists’ Latent Needs from Multimodal UGC: A Generative AI Approach to Precision Tourism Marketing”. \n
-Joint PhD Supervision Scheme with Leading Universities 2025\/26, PolyU (UGC), 2026\/11-2027\/11.
+- {{<span class="project-date">}}Nov 2026 – Nov 2027{{</span>}} {{<span class="project-title">}}*Inferring Tourists’ Latent Needs from Multimodal UGC: A Generative AI Approach to Precision Tourism Marketing*{{</span>}} {{<span class="project-agency">}}Joint PhD Supervision Scheme with Leading Universities 2025\/26, PolyU (UGC){{</span>}}
 
-- “Research on Enhancing the Integration of Cultural, Tourism, Sports, and Commercial Resources in Liaoning Province and Improving Northeast Asia Regional Influence through the Application of Hong Kong's Digital Technologies”. \n
-Liaoning Province Economic and Social Development Research Project (Liaoning-Hong Kong-Macao Joint, Commissioned Project), Major Project (重大项目), Liaoning Provincial Federation of Social Sciences, Liaoning Province Government, 2026\/01-2027\/12. \n
-Role: PI.
+- {{<span class="project-date">}}Mar 2026 – Mar 2029{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Unlocking the Power of Tourism and Hotel Short Video Marketing: Machine Learning and Econometric Insights on User Engagement and Purchase Intention*{{</span>}} {{<span class="project-agency">}}School Awards for Outstanding Achievement, The Hong Kong Polytechnic University{{</span>}}
 
-- “Unlocking the Power of Tourism and Hotel Short Video Marketing: Machine Learning and Econometric Insights on User Engagement and Purchase Intention”. \n
-School Awards for Outstanding Achievement, The Hong Kong Polytechnic University, 2026\/03-2029\/03. \n
-Role: PI.
+- {{<span class="project-date">}}Jan 2026 – Dec 2027{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Research on Enhancing the Integration of Cultural, Tourism, Sports, and Commercial Resources in Liaoning Province and Improving Northeast Asia Regional Influence through the Application of Hong Kong's Digital Technologies*{{</span>}} {{<span class="project-agency">}}Liaoning Province Economic and Social Development Research Project (Liaoning-Hong Kong-Macao Joint, Commissioned Project), Major Project (重大项目), Liaoning Provincial Federation of Social Sciences, Liaoning Province Government{{</span>}}
 
-- “Assessing the Influence of Large Language Model-Driven Multidimensional Sentiments in Online Reviews on Heterogeneous Consumer Demand”. \n
-National Social Science Fund of China (NSSFC) (国家社会科学基金), 2025\/10-2028\/12. \n
-Role: Co-I.
+- {{<span class="project-date">}}Nov 2025 – Oct 2026{{</span>}} {{<span class="grant-role">}}Co-I{{</span>}} {{<span class="project-title">}}*Smart Mega Events: A Cross-city Comparative Analysis of Event Portfolios and Public Perceptions Using Online Data and Large Language Models*{{</span>}} {{<span class="project-agency">}}Hong Kong Public Policy Research Funding Scheme (PPRFS){{</span>}}
 
-- “Smart Mega Events: A Cross-city Comparative Analysis of Event Portfolios and Public Perceptions Using Online Data and Large Language Models”. \n
-Hong Kong Public Policy Research Funding Scheme (PPRFS), 2025\/11-2026\/10. \n
-Role: Co-I.
+- {{<span class="project-date">}}Oct 2025 – Dec 2028{{</span>}} {{<span class="grant-role">}}Co-I{{</span>}} {{<span class="project-title">}}*Assessing the Influence of Large Language Model-Driven Multidimensional Sentiments in Online Reviews on Heterogeneous Consumer Demand*{{</span>}} {{<span class="project-agency">}}National Social Science Fund of China (NSSFC) (国家社会科学基金){{</span>}}
 
-- “Web 3.0 and AI Laboratory”. \n
-Hong Kong Cyberport & PolyU. Donation Fund, 2025-2030. \n
-Role: Co-PI.
+- {{<span class="project-date">}}Jan 2025 – Dec 2028{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Influencing factors and mechanisms of Micro, Small and Medium Tourism Enterprises’ survival and resilience in the VUCA environment: Analysis integrating multi-source heterogeneous big data*{{</span>}} {{<span class="official-name">}}VUCA环境下中小微旅游企业生存和韧性的影响因素及作用机理：融合多源异构大数据的分析{{</span>}} {{<span class="project-agency">}}National Natural Science Foundation of China (NSFC), General Program (国家自然科学基金面上项目){{</span>}}
 
-- “Human-AI fusion: Revolutionizing hotel marketing with generative intelligence”. \n
-Institute of Advanced Studies (IAS) Fellowship Grant, University of Surrey, 2025-2026. \n
-Role: PI.
+- {{<span class="project-date">}}Jan 2025 – Dec 2027{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*An artificial intelligence-empowered micro- and macro- survival prediction, monitoring and management framework for small hospitality businesses: An interdisciplinary perspective*{{</span>}} {{<span class="project-agency">}}Hong Kong Research Grants Council (RGC), General Research Fund (GRF){{</span>}}
 
-- “Tourism enterprise survival analysis and prediction: An explorative study based on multi-modal graph neural network” (旅游企业生存分析与预测：基于多模式图神经网络的探索性研究). \n
-Zhejiang University-Hong Kong Polytechnic University Joint Education Program ‒ Discipline and Student Development Support Fund, 2024\/12-2026\/12. \n
-Role: PI.
+- {{<span class="project-date">}}2025 – 2030{{</span>}} {{<span class="grant-role">}}Co-PI{{</span>}} {{<span class="project-title">}}*Web 3.0 and AI Laboratory*{{</span>}} {{<span class="project-agency">}}Hong Kong Cyberport & PolyU. Donation Fund{{</span>}}
 
-- “Influencing factors and mechanisms of Micro, Small and Medium Tourism Enterprises’ survival and resilience in the VUCA environment: Analysis integrating multi-source heterogeneous big data” (VUCA环境下中小微旅游企业生存和韧性的影响因素及作用机理：融合多源异构大数据的分析). \n
-*National Natural Science Foundation of China (NSFC)*, General Program (国家自然科学基金面上项目), 2025\/01-2028\/12. \n
-Role: PI.
+- {{<span class="project-date">}}2025 – 2026{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Human-AI fusion: Revolutionizing hotel marketing with generative intelligence*{{</span>}} {{<span class="project-agency">}}Institute of Advanced Studies (IAS) Fellowship Grant, University of Surrey{{</span>}}
 
-- “An artificial intelligence-empowered micro- and macro- survival prediction, monitoring and management framework for small hospitality businesses: An interdisciplinary perspective”. \n
-*Hong Kong Research Grant Council (RGC), General Research Fund (GRF)*, 2025\/01-2027\/12. \n
-Role: PI.
+- {{<span class="project-date">}}Dec 2024 – Dec 2026{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Tourism enterprise survival analysis and prediction: An explorative study based on multi-modal graph neural network*{{</span>}} {{<span class="official-name">}}旅游企业生存分析与预测：基于多模式图神经网络的探索性研究{{</span>}} {{<span class="project-agency">}}Zhejiang University-Hong Kong Polytechnic University Joint Education Program ‒ Discipline and Student Development Support Fund{{</span>}}
 
-- “Multimodal social media data processing and business prediction based on multimodal data”. \n
-The Hong Kong Scholars Program, Society of Hong Kong Scholars & China National Postdoctoral Council, 2024-2026. \n
-Role: PI.
+- {{<span class="project-date">}}Nov 2024 – Oct 2026{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Generative AI and Large Language Models in the Hotel Industry: Impacts, Human–Machine Interaction, and Industry Applications*{{</span>}} {{<span class="project-agency">}}The Hong Kong Polytechnic University Faculty\/School Grant{{</span>}}
 
-- “Social Media Marketing Effectiveness Prediction: A Novel Deep Multimodal Fusion Approach”. \n
-*PolyU PAIR, RCDTT Hotel ICON Grant*, 2024\/10-2026\/09. \n
-Role: PI.
+- {{<span class="project-date">}}Oct 2024 – Sep 2026{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Social Media Marketing Effectiveness Prediction: A Novel Deep Multimodal Fusion Approach*{{</span>}} {{<span class="project-agency">}}PolyU PAIR, RCDTT Hotel ICON Grant{{</span>}}
 
-- “Generative AI and Large Language Models in the Hotel Industry: Impacts, Human–Machine Interaction, and Industry Applications”, \n
-The Hong Kong Polytechnic University Faculty\/School Grant, 2024\/11-2026\/10, \n
-Role: PI.
+- {{<span class="project-date">}}Aug 2024 – Jul 2026{{</span>}} {{<span class="grant-role">}}Co-I{{</span>}} {{<span class="project-title">}}*Advance the modelling of tourist intra-urban destination choice: Crowdsourced data fusion and development of discrete choice models*{{</span>}} {{<span class="project-agency">}}PolyU PAIR, Research Grant of Research Centre for Digital Transformation of Tourism (RCdTT Grant){{</span>}} {{<span class="project-note">}}PI: Yang Xu.{{</span>}}
 
-- “Tourism and Hospitality Transformed: Navigating with AI and Big Data”, \n
-Financial Support for Book Writing, The Hong Kong Polytechnic University, 2024-2027, \n
-Role: PI (First author of the proposed book).
+- {{<span class="project-date">}}2024 – 2026{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Multimodal social media data processing and business prediction based on multimodal data*{{</span>}} {{<span class="project-agency">}}The Hong Kong Scholars Program, Society of Hong Kong Scholars & China National Postdoctoral Council{{</span>}}
 
-- “Advance the modelling of tourist intra-urban destination choice: Crowdsourced data fusion and development of discrete choice models”, \n
-PolyU PAIR, *Research Grant of Research Centre for Digital Transformation of Tourism (RCdTT Grant)*, 2024\/08-2026\/07. \n
-Role: Co-I. PI: Yang Xu.
+- {{<span class="project-date">}}2024 – 2027{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Tourism and Hospitality Transformed: Navigating with AI and Big Data*{{</span>}} {{<span class="project-agency">}}Financial Support for Book Writing, The Hong Kong Polytechnic University{{</span>}} {{<span class="project-note">}}First author of the proposed book.{{</span>}}
 
-- “Spatial-temporal prediction of tourism competitiveness and its mechanism based on multimodal data and machine learning”, \n
-*RGC Hong Kong Ph.D. Fellowship Scheme (HKPFS)*, 2024-2026. \n
-Role: Chief Supervisor.
+- {{<span class="project-date">}}2024 – 2026{{</span>}} {{<span class="grant-role">}}Chief Supervisor{{</span>}} {{<span class="project-title">}}*Spatial-temporal prediction of tourism competitiveness and its mechanism based on multimodal data and machine learning*{{</span>}} {{<span class="project-agency">}}RGC Hong Kong Ph.D. Fellowship Scheme (HKPFS){{</span>}}
 
-- "Exploring the Impacts of Metaverse Technologies on the Tourism Industry”, \n
-Research Matching Grant Scheme (RMGS), University Grants Committee, 2023-2026. \n
-Role: Co-PI. Representative PI: Jason Zhang.
+- {{<span class="project-date">}}2023 – 2026{{</span>}} {{<span class="grant-role">}}Co-PI{{</span>}} {{<span class="project-title">}}*Exploring the Impacts of Metaverse Technologies on the Tourism Industry*{{</span>}} {{<span class="project-agency">}}Research Matching Grant Scheme (RMGS), University Grants Committee{{</span>}} {{<span class="project-note">}}Representative PI: Jason Zhang.{{</span>}}
 
-- “Towards Business Sustainability and Resilience: Risk Modelling and Survival Prediction of Tourism MSMEs based on Multi-source and Multimodal Big Data Fusion”, \n
-SHTM Interdisciplinary Large Grant, Hong Kong Polytechnic University, 2023-2027. \n
-Role: PI.
+- {{<span class="project-date">}}2023 – 2027{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Towards Business Sustainability and Resilience: Risk Modelling and Survival Prediction of Tourism MSMEs based on Multi-source and Multimodal Big Data Fusion*{{</span>}} {{<span class="project-agency">}}SHTM Interdisciplinary Large Grant, Hong Kong Polytechnic University{{</span>}}
 
 
-== Completed Fundings
+== {{<span id="completed">}}Completed Projects{{</span>}}
 
+- {{<span class="project-date">}}Dec 2022 – Nov 2024{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Multimodal Sentiment-based Content Selection and Image Design for Tourist Attractions: A Deep Leaning Method*{{</span>}} {{<span class="project-agency">}}Departmental General Research Funds (DGRF) of Hong Kong Polytechnic University{{</span>}}
 
-- “Multimodal Sentiment-based Content Selection and Image Design for Tourist Attractions: A Deep Leaning Method”. \n
-Departmental General Research Funds (DGRF) of Hong Kong Polytechnic University, 2022\/12-2024\/11. \n
-Role: PI.
+- {{<span class="project-date">}}2022 – 2025{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Do User-generated Visual Contents Matter for Hotel Revenue Performance? An Empirical Analysis Using Machine Learning and Dynamic Panel Data Model*{{</span>}} {{<span class="project-agency">}}The Research Grant awarded by the School Research Excellence Award (Individual), The Hong Kong Polytechnic University{{</span>}}
 
-- “Do User-generated Visual Contents Matter for Hotel Revenue Performance? An Empirical Analysis Using Machine Learning and Dynamic Panel Data Model”. \n
-The Research Grant awarded by the School Research Excellence Award (Individual), The Hong Kong Polytechnic University, 2022-2025. \n
-Role: PI.
+- {{<span class="project-date">}}Oct 2021 – Sep 2023{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Posting Online Reviews with Photos: An Investigation of Motivation and Impact in the Restaurant Industry*{{</span>}} {{<span class="project-agency">}}Departmental General Research Funds (DGRF) of Hong Kong Polytechnic University{{</span>}}
 
+- {{<span class="project-date">}}Jul 2021 – Jul 2023{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*The Impact of Customer Generated Images on Customer Engagement and Product Rating: A Deep Learning and Panel Data Analysis*{{</span>}} {{<span class="project-agency">}}Hong Kong Research Grants Council (RGC) Direct Allocation Grant (DAG){{</span>}}
 
-- “The Impact of Customer Generated Images on Customer Engagement and Product Rating: A Deep Learning and Panel Data Analysis”. \n
-*Hong Kong Research Grant Council (RGC) Direct Allocation Grant (DAG)*, 2021\/7-2023\/7. \n
-Role: PI.
+- {{<span class="project-date">}}Jan 2021 – Dec 2022{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Monitoring and Forecasting Tourism Demand Using Online Search Traffic and Social Media Data*{{</span>}} {{<span class="project-agency">}}Hong Kong Research Grants Council (RGC) Early Career Scheme (ECS){{</span>}} {{<span class="project-note">}}Highest rating: Satisfactory. Comments: The PI and the research team have done an excellent job of completing the project. In particular, they published the research outcomes in three top-tier journals with significant value propositions for academics and practitioners. This is an exemplary case for the hospitality and tourism researchers who prepare the grant proposals.{{</span>}}
 
-- “Monitoring and Forecasting Tourism Demand Using Online Search Traffic and Social Media Data”, \n
-*Hong Kong Research Grant Council (RGC) Early Career Scheme (ECS)*, 2021\/01-2022\/12. \n
-Role: PI. Highest rating: Satisfactory. Comments: The PI and the research team have done an excellent job of completing the project. In particular, they published the research outcomes in three top-tier journals with significant value propositions for academics and practitioners. This is an exemplary case for the hospitality and tourism researchers who prepare the grant proposals.
+- {{<span class="project-date">}}Sep 2020 – Sep 2022{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Appearance Discrimination, Self-disclosure, and Trust in Peer-to-Peer Sharing Markets: Evidence from Airbnb*{{</span>}} {{<span class="project-agency">}}Departmental General Research Funds (DGRF) of Hong Kong Polytechnic University{{</span>}}
 
-- “Market Bilateral Image Information Mining and Its Influence Mechanism on Consumers' Purchase Decisions”, \n
-*National Natural Science Foundation of China (NSFC), Young Scientists Fund (国家自然科学基金青年项目)*, 2020\/01-2022\/12. \n
-Role: PI.
+- {{<span class="project-date">}}Jan 2020 – Dec 2022{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Market Bilateral Image Information Mining and Its Influence Mechanism on Consumers' Purchase Decisions*{{</span>}} {{<span class="project-agency">}}National Natural Science Foundation of China (NSFC), Young Scientists Fund (国家自然科学基金青年项目){{</span>}}
 
-- “Modeling and Forecasting Tourism Demand in Hong Kong SAR Using the Mixed Frequency Approach – Theoretical Exposition and Empirical Evidence”, \n
-*National Natural Science Foundation of China (NSFC)*, 2017-2021. \n
-Role: Co-I.
+- {{<span class="project-date">}}2019 – 2022{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Tourism Demand Forecasting Based on Internet Big Data from Multiple Sources: Methods and Empirical Applications*{{</span>}} {{<span class="project-agency">}}Hospitality and Tourism Research Centre (HTRC), Hong Kong Polytechnic University{{</span>}}
 
-- “Tourism Demand Forecasting Based on Internet Big Data from Multiple Sources: Methods and Empirical Applications”, \n
-Hospitality and Tourism Research Centre (HTRC), Hong Kong Polytechnic University, 2019-2022. \n
-Role: PI.
+- {{<span class="project-date">}}2019 – 2020{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Are You Happy for Me? How Sharing Positive Tourism Experiences on Social Media Boosts Post-Trip Evaluation and Life Satisfaction*{{</span>}} {{<span class="project-agency">}}Departmental General Research Funds of Hong Kong Polytechnic University (DGRF){{</span>}}
 
-- “Posting Online Reviews with Photos: An Investigation of Motivation and Impact in the Restaurant Industry”, \n
-Departmental General Research Funds (DGRF) of Hong Kong Polytechnic University, 2021\/10-2023\/09. \n
-Role: PI.
+- {{<span class="project-date">}}2019 – 2021{{</span>}} {{<span class="grant-role">}}PI{{</span>}} {{<span class="project-title">}}*Fraudulent Online Reviews: Firms’ Coping Strategies and Customers’ Responses*{{</span>}} {{<span class="project-agency">}}Start-up Fund for New Recruits of Hong Kong Polytechnic University{{</span>}}
 
-- “Appearance Discrimination, Self-disclosure, and Trust in Peer-to-Peer Sharing Markets: Evidence from Airbnb”, \n
-Departmental General Research Funds (DGRF) of Hong Kong Polytechnic University, 2020\/09-2022\/09. \n
-Role: PI.
+- {{<span class="project-date">}}2017 – 2021{{</span>}} {{<span class="grant-role">}}Co-I{{</span>}} {{<span class="project-title">}}*Modeling and Forecasting Tourism Demand in Hong Kong SAR Using the Mixed Frequency Approach – Theoretical Exposition and Empirical Evidence*{{</span>}} {{<span class="project-agency">}}National Natural Science Foundation of China (NSFC){{</span>}}
 
-- “Are You Happy for Me? How Sharing Positive Tourism Experiences on Social Media Boosts Post-Trip Evaluation and Life Satisfaction”, \n
-Departmental General Research Funds of Hong Kong Polytechnic University (DGRF), 2019-2020. \n
-Role: PI.
-
-- “Fraudulent Online Reviews: Firms’ Coping Strategies and Customers’ Responses”, \n
-Start-up Fund for New Recruits of Hong Kong Polytechnic University, 2019-2021. \n
-Role: PI.
-
-
-
+~~~
+{}{raw}
+</div>
+~~~

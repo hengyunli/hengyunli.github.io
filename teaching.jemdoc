@@ -1,19 +1,96 @@
 # jemdoc: menu{MENU}{teaching.html}
 # jemdoc: nofooter
-= Hengyun Neil Li - Teaching
+# jemdoc: title{Hengyun Neil Li - Teaching}
+= {{<span class="site-name">}}Hengyun Neil Li{{</span>}} Teaching
+[\#polyu PolyU] [\#usc South Carolina]
 
 
-== Teaching at Hong Kong Polytechnic University
+~~~
+{}{raw}
+<div class="courses">
+~~~
 
-- HTM582 Research Methods, Fall’2018 (4.8\/5.0), Spring’2019 (4.8\/5.0), Fall’2022 (4,8&4.7\/5.0), Fall’2023 (4.9&4.7\/5.0), Fall’2024 (4.9&4.9\/5.0).
-- HTM531 Revenue Management, Summer’2019 (4.7\/5.0), Summer’2020 (4.9\/5.0), Fall’2021 (4.7\/5.0), Spring’2023 (5.0\/5.0), Spring’2024 (4.9\/5.0).
-- HTM581 Independent Studies, Spring’2020 (4.3\/5.0).
-- HTM560 Wine Economics, Spring’2020 (4.9\/5.0), Spring’2021 (4.7\/5.0), Summer’2022 (4.3\/5.0).
-- HTM4337 Revenue Management, Fall’2020 (4.3&4.3\/5.0)
-- HTM563 Revenue Management in Hospitality Industry, Spring’2023 (4.8\/5.0). \n
-Average SFQ Results 4.71\/5.0.
+== {{<span id="polyu">}}The Hong Kong Polytechnic University{{</span>}}
 
-== Teaching at University of South Carolina
+~~~
+{}{raw}
+<p class="course-average">Average SFQ score &nbsp;<strong>4.71 / 5.0</strong></p>
+<div class="course-list">
+  <div class="course-entry">
+    <span class="course-code">HTM582</span>
+    <h3>Research Methods</h3>
+    <dl class="course-terms" aria-label="SFQ scores out of 5">
+      <div><dt>Fall 2018</dt><dd>4.8</dd></div>
+      <div><dt>Spring 2019</dt><dd>4.8</dd></div>
+      <div><dt>Fall 2022</dt><dd>4,8 &amp; 4.7</dd></div>
+      <div><dt>Fall 2023</dt><dd>4.9 &amp; 4.7</dd></div>
+      <div><dt>Fall 2024</dt><dd>4.9 &amp; 4.9</dd></div>
+    </dl>
+  </div>
+  <div class="course-entry">
+    <span class="course-code">HTM531</span>
+    <h3>Revenue Management</h3>
+    <dl class="course-terms" aria-label="SFQ scores out of 5">
+      <div><dt>Summer 2019</dt><dd>4.7</dd></div>
+      <div><dt>Summer 2020</dt><dd>4.9</dd></div>
+      <div><dt>Fall 2021</dt><dd>4.7</dd></div>
+      <div><dt>Spring 2023</dt><dd>5.0</dd></div>
+      <div><dt>Spring 2024</dt><dd>4.9</dd></div>
+    </dl>
+  </div>
+  <div class="course-entry">
+    <span class="course-code">HTM581</span>
+    <h3>Independent Studies</h3>
+    <dl class="course-terms" aria-label="SFQ scores out of 5">
+      <div><dt>Spring 2020</dt><dd>4.3</dd></div>
+    </dl>
+  </div>
+  <div class="course-entry">
+    <span class="course-code">HTM560</span>
+    <h3>Wine Economics</h3>
+    <dl class="course-terms" aria-label="SFQ scores out of 5">
+      <div><dt>Spring 2020</dt><dd>4.9</dd></div>
+      <div><dt>Spring 2021</dt><dd>4.7</dd></div>
+      <div><dt>Summer 2022</dt><dd>4.3</dd></div>
+    </dl>
+  </div>
+  <div class="course-entry">
+    <span class="course-code">HTM4337</span>
+    <h3>Revenue Management</h3>
+    <dl class="course-terms" aria-label="SFQ scores out of 5">
+      <div><dt>Fall 2020</dt><dd>4.3 &amp; 4.3</dd></div>
+    </dl>
+  </div>
+  <div class="course-entry">
+    <span class="course-code">HTM563</span>
+    <h3>Revenue Management in Hospitality Industry</h3>
+    <dl class="course-terms" aria-label="SFQ scores out of 5">
+      <div><dt>Spring 2023</dt><dd>4.8</dd></div>
+    </dl>
+  </div>
+</div>
+~~~
 
-- HRTM 381 Destination Marketing and Management, Fall’2015, Fall’2016, Fall’2017, Spring’2018.
-- HRTM 110 Introduction to Hospitality Industry, Spring’2017, Fall’2017.
+
+== {{<span id="usc">}}University of South Carolina{{</span>}}
+
+~~~
+{}{raw}
+<div class="course-list">
+  <div class="course-entry">
+    <span class="course-code">HRTM 381</span>
+    <h3>Destination Marketing and Management</h3>
+    <div class="course-terms"><span>Fall 2015</span><span>Fall 2016</span><span>Fall 2017</span><span>Spring 2018</span></div>
+  </div>
+  <div class="course-entry">
+    <span class="course-code">HRTM 110</span>
+    <h3>Introduction to Hospitality Industry</h3>
+    <div class="course-terms"><span>Spring 2017</span><span>Fall 2017</span></div>
+  </div>
+</div>
+~~~
+
+~~~
+{}{raw}
+</div>
+~~~
