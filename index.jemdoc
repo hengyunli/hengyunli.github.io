@@ -91,6 +91,10 @@ Interested in joining the group? [openings.html View research opportunities and 
 <div class="news">
 ~~~
 
+
+# begin-news
+- {{<span class="event-date">}}Dec 2026{{</span>}} One journal paper got accepted by *Tourism Management* entitled “[publications.html\#spatial-relational Spatial-relational interdependencies and restaurant survival: A multidimensional proximity-aware dynamic graph learning framework]”. Congratulations to Yilong!
+
 - {{<span class="event-date">}}Dec 2026{{</span>}} I was invited to speak on [media.html\#hotel-index digital transformation in Chinese hotel groups] at IMPACT2026.
 
 - {{<span class="event-date">}}Nov 2026{{</span>}} Production and Operations Management accepted our [publications.html\#crossing-platforms study of revenue prediction across platforms].
@@ -98,13 +102,6 @@ Interested in joining the group? [openings.html View research opportunities and 
 - {{<span class="event-date">}}Nov 2026{{</span>}} The China Hospitality Association invited me to give keynotes at its 2026 industry conference and its [media.html\#ai-hotels first hotel AI conference].
 
 - {{<span class="event-date">}}Nov 2026{{</span>}} I was listed among the [awards.html\#year-2026 world’s top 2% most-cited scientists] in 2026.
-
-~~~
-{}{raw}
-<details class="earlier-news"><summary>Earlier news</summary>
-~~~
-
-=== 2026
 
 - {{<span class="event-date">}}Nov 2026{{</span>}} We are pleased to welcome Chunxu, a student in Xi’an Jiaotong University’s Young Gifted Program (西安交通大學少年班), as a full-time joint PhD student.
 
@@ -123,7 +120,6 @@ Interested in joining the group? [openings.html View research opportunities and 
 - {{<span class="event-date">}}Oct 2026{{</span>}} I have been awarded funding as a Co-Investigator under the Hong Kong RGC Competitive Research Funding Scheme for the project titled “Cross-Modal Tourism Analytics for Real-Time Preference Monitoring and Demand Forecasting.”
 
 - {{<span class="event-date">}}Sep 2026{{</span>}} I was invited to speak at the SHTM × Pseudo Lab Joint Forum & Workshop: AI for Smart Hospitality, Tourism & Culture.
-
 
 - {{<span class="event-date">}}Sep 2026{{</span>}} I am pleased to welcome Qianwen from Nankai University to my team as a full-time PhD student. Welcome aboard!
 
@@ -164,8 +160,6 @@ Interested in joining the group? [openings.html View research opportunities and 
 - {{<span class="event-date">}}Jan 2026{{</span>}} Congratulations to Dr. Li for having three first-author papers ranked among the *Top 8 Most Cited Articles* in Tourism Management \[ABS4 Business Journal\] and Annals of Tourism Research \[ABS4 Business Journal\] since January 2023.
 
 - {{<span class="event-date">}}Jan 2026{{</span>}} I was invited by PolyU SHTM and Hong Kong Hotel Association to deliver a 6-hours industry workshop at the 2026 Hong Kong PolyU Winter School on the topic of “*AI-Augmented Dynamic Pricing and Revenue Optimization*.”
-
-=== 2025
 
 - {{<span class="event-date">}}Dec 2025{{</span>}} I was awarded the *Major Project* of the Liaoning Province Economic and Social Development Research Project, Liaoning-Hong Kong-Macao Joint Project!
 
@@ -215,8 +209,6 @@ Interested in joining the group? [openings.html View research opportunities and 
 
 - {{<span class="event-date">}}Jan 2025{{</span>}} One journal paper got accepted by *Journal of Travel Research* entitled “Beyond Visual Appeal: The Impact of Multisensory Experience of Hotel Marketing and Review Images on Sales”.
 
-=== 2024
-
 - {{<span class="event-date">}}Dec 2024{{</span>}} I am pleased to announce that I have received the Institute of Advanced Studies (IAS) Fellowship Award from the University of Surrey, UK. This honor includes support for a visit to the university to conduct interdisciplinary research during the 2025-26 academic year.
 
 - {{<span class="event-date">}}Dec 2024{{</span>}} I was invited to give talks at the Zhejiang University–The Hong Kong Polytechnic University Joint Center and Southeast University respectively, titled: “Restaurant survival prediction using online customer-generated content and artificial intelligence”.
@@ -241,18 +233,14 @@ Interested in joining the group? [openings.html View research opportunities and 
 
 - {{<span class="event-date">}}Sep 2024{{</span>}} One journal paper got accepted by *Annals of Tourism Research* entitled "User-generated photos in hotel demand forecasting".
 
-
 - {{<span class="event-date">}}Jul 2024{{</span>}} I was funded by *GRF* grant awarded by the *Hong Kong Research Grants Council (RGC)* entitled "An Artificial Intelligence-Empowered Micro- and Macro-Survival Prediction, Monitoring and Management Framework for Small Hospitality Businesses: An Interdisciplinary Perspective".
 
 - {{<span class="event-date">}}Jul 2024{{</span>}} I received book-writing support from The Hong Kong Polytechnic University for “Tourism and Hospitality Transformed: Navigating with AI and Big Data”.
 
-
-=== 2023
-
 - {{<span class="event-date">}}Jul 2023{{</span>}} New appointment as *Associate Professor* at the School of Hotel and Tourism Management, The Hong Kong Polytechnic University.
+# end-news
 
 ~~~
 {}{raw}
-</details>
 </div>
 ~~~

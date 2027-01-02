@@ -1512,6 +1512,32 @@ def procfile(f):
     # jem: XXX this is where you would intervene to do a fast open/close.
     f.outf.close()
 
+def group_news(source, visible=10):
+  """Keep the first items visible and group older news by year."""
+  before, marker, tail = source.partition('# begin-news\n')
+  if not marker:
+    return source
+  entries, end, after = tail.partition('# end-news\n')
+  if not end:
+    raise ValueError('Missing # end-news')
+  output = []
+  last_year = None
+  count = 0
+  for line in entries.splitlines():
+    date = re.match(r'^- .*?class="event-date".*?(\d{4})\{\{</span>', line)
+    if date:
+      if count == visible:
+        output.append('~~~\n{}{raw}\n<details class="earlier-news"><summary>Earlier news</summary>\n~~~\n')
+      if count >= visible and date[1] != last_year:
+        last_year = date[1]
+        output.append('=== ' + last_year + '\n')
+      count += 1
+    output.append(line)
+  if count > visible:
+    output.append('\n~~~\n{}{raw}\n</details>\n~~~')
+  return before + '\n'.join(output) + '\n' + after
+
+
 def main():
   if len(sys.argv) == 1 or sys.argv[1] in ('--help', '-h'):
     showhelp()
@@ -1568,6 +1594,10 @@ def main():
       thisout = outname
 
     infile = open(inname, 'rb')
+    if os.path.basename(inname) == 'index.jemdoc':
+      with infile:
+        source = infile.read().decode('utf-8').replace('\r\n', '\n')
+      infile = io.BytesIO(group_news(source).encode('utf-8'))
     outfile = open(thisout, 'w', encoding='utf-8')
 
     f = controlstruct(infile, outfile, conf, inname)
